@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김영은 | 첼리스트 · 수원대학교 음악대학 교수</title>
-<meta name="description" content="첼리스트 김영은의 공식 홈페이지. 연주 영상, 2026 독주회 〈Cello in Motion〉 기록, 수원대학교 관현악과·일반대학원 음악학과의 교육 활동과 약력, 앙상블(ATME·럿거스 콰르텟), 문의 안내.">
+<meta name="description" content="첼리스트 김영은의 공식 홈페이지. 2026 독주회 〈Cello in Motion〉 전곡 실황 영상과 협연·독주회·실내악 대표 연주 아카이브, 수원대학교 관현악과·일반대학원 음악학과의 교육 활동과 약력, 앙상블(ATME·럿거스 콰르텟), 문의 안내.">
 <meta name="author" content="김영은">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://youngeunkim.kr/">
@@ -14,9 +14,10 @@
 <meta property="og:title" content="김영은 | 첼리스트 · 수원대학교 음악대학 교수">
 <meta property="og:description" content="첼로의 깊은 울림으로, 다음 세대의 소리로. 연주 영상과 2026 독주회 〈Cello in Motion〉의 기록.">
 <meta property="og:url" content="https://youngeunkim.kr/">
-<meta property="og:image" content="https://youngeunkim.kr/assets/img/poster.jpg">
-<meta property="og:image:alt" content="김영은 첼로 독주회 Cello in Motion 포스터">
+<meta property="og:image" content="https://youngeunkim.kr/assets/img/og-cover.jpg">
+<meta property="og:image:alt" content="첼로를 안고 있는 첼리스트 김영은">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://youngeunkim.kr/assets/img/og-cover.jpg">
 <meta name="theme-color" content="#1f1a17">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/portrait-square.jpg">
@@ -209,7 +210,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 }
 .hero-figure .plate::after{content:"";position:absolute;inset:9px;border:1px solid rgba(203,176,131,.32)}
 .hero-figure .frame{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--stone);box-shadow:0 30px 60px -42px rgba(36,31,28,.75)}
-.hero-figure .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:saturate(.97) contrast(1.02)}
+.hero-figure .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.98) contrast(1.01)}
 .hero-figure .frame::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(247,242,232,.28)}
 .hero-figure figcaption{
   position:relative;display:flex;justify-content:space-between;align-items:center;gap:16px;
@@ -520,6 +521,17 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   .contact-grid{margin-top:20px}
   .section{padding:64px 0}
 }
+/* archive feature photo */
+.perf-feature{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(20px,3.4vw,44px);align-items:center;margin:0 0 clamp(34px,4.6vw,54px)}
+.perf-feature img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 32%;filter:saturate(.96) contrast(1.02);box-shadow:0 30px 60px -40px rgba(36,31,28,.75)}
+.perf-feature figcaption{display:flex;flex-direction:column;gap:10px}
+.perf-feature .pf-eyebrow{font-family:var(--display);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.perf-feature b{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);font-weight:300;letter-spacing:-0.03em;line-height:1.4}
+.perf-feature span{font-size:12.5px;letter-spacing:.04em;color:var(--muted)}
+@media (max-width:760px){
+  .perf-feature{grid-template-columns:1fr;gap:18px}
+  .perf-feature img{max-width:260px}
+}
 /* performance archive responsive */
 @media (max-width:1080px){
   .perf-grid{grid-template-columns:repeat(3,1fr)}
@@ -611,7 +623,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
         <div class="frame-wrap">
           <div class="plate" aria-hidden="true"></div>
           <div class="frame">
-            <img src="assets/img/portrait.jpg" width="960" height="1280" alt="첼리스트 김영은 프로필 사진" fetchpriority="high">
+            <img src="assets/img/hero-cello.jpg" width="1100" height="1744" alt="첼로를 안고 서 있는 첼리스트 김영은" fetchpriority="high">
           </div>
           <span class="vertical-word" aria-hidden="true">The Voice of the Cello</span>
         </div>
@@ -683,7 +695,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <a class="vlink" href="https://www.youtube.com/watch?v=MbREBQ8pPHI" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
             </figcaption>
           </figure>
-          <figure class="vcard vcard--wide" data-video="igKLUfz2MTs" data-title="Cassadó · 레키에브로스 D장조">
+          <figure class="vcard vcard--wide" data-video="Iw-2wHTSw74" data-title="Cassadó · 레키에브로스 D장조">
             <button class="stage" type="button" aria-label="레키에브로스 D장조 영상 재생">
               <img src="https://i.ytimg.com/vi/igKLUfz2MTs/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 레키에브로스 D장조 실황" loading="lazy">
               <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
@@ -977,7 +989,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
         <div>
           <p class="eyebrow">03 — Performance Archive</p>
           <h2>대표 연주 아카이브</h2>
-          <p class="lead">오케스트라 협연과 독주회, 실내악 무대에서 남긴 대표 연주 21편을 모았습니다. 카드를 누르면 유튜브에서 그대로 재생됩니다.</p>
+          <p class="lead">오케스트라 협연과 독주회, 실내악 무대에서 남긴 대표 연주 29편을 모았습니다. 카드를 누르면 유튜브에서 그대로 재생됩니다.</p>
         </div>
         <a class="more" href="https://www.youtube.com/@김영은cello" target="_blank" rel="noopener">
           김영은 cello 채널
@@ -985,10 +997,19 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
         </a>
       </div>
 
+      <figure class="perf-feature reveal">
+        <img src="assets/img/stage-cello.jpg" width="640" height="960" alt="예술의전당 무대에서 첼로를 연주하는 김영은" loading="lazy">
+        <figcaption>
+          <span class="pf-eyebrow">On Stage</span>
+          <b>조명 아래, 소리가 남긴 자리</b>
+          <span>2026. 11. 28 예술의전당 인춘아트홀 · 〈Cello in Motion〉</span>
+        </figcaption>
+      </figure>
+
       <div class="perf-block reveal">
         <div class="perf-block-head">
           <h3>협연 <em>Concerto</em></h3>
-          <span>7 Performances</span>
+          <span>9 Performances</span>
         </div>
         <div class="perf-grid">
           <a class="perf" href="https://www.youtube.com/watch?v=d4uR0zi6Ew8" target="_blank" rel="noopener">
@@ -997,8 +1018,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>드보르자크 첼로협주곡 b단조 Op.104</h4>
-            <p class="meta"><b>밀레니엄 심포니 오케스트라 · 지휘 최영선</b><br>2021. 8. 20 예술의전당 콘서트홀</p>
-            <span class="len">41분</span>
+            <p class="meta"><b>밀레니엄 심포니 오케스트라 · 지휘 최영선</b><br>2021. 8. 20 예술의전당 콘서트홀 · 41분</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=QZZ584KPZK0" target="_blank" rel="noopener">
             <span class="pic">
@@ -1006,8 +1026,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>엘가 첼로협주곡 e단조 Op.85</h4>
-            <p class="meta"><b>뉴서울필하모닉오케스트라 · 지휘 박태영</b><br>2017. 7. 12 창단 26주년 기념연주회</p>
-            <span class="len">29분</span>
+            <p class="meta"><b>뉴서울필하모닉오케스트라 · 지휘 박태영</b><br>2017. 7. 12 창단 26주년 기념연주회 · 29분</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=ECMmkxcxsUc" target="_blank" rel="noopener">
             <span class="pic">
@@ -1015,8 +1034,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>포퍼 〈헝가리안 랩소디〉</h4>
-            <p class="meta"><b>군포 프라임 필하모닉 · 지휘 자코모 로프리에노</b><br>한경arteTV 중계</p>
-            <span class="len">8분 8초</span>
+            <p class="meta"><b>군포 프라임 필하모닉 · 지휘 자코모 로프리에노</b><br>한경arteTV 중계 · 8분 8초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=2c_En7XRuTQ" target="_blank" rel="noopener">
             <span class="pic">
@@ -1024,8 +1042,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>이안삼 작곡 〈금빛날개 Golden Wings〉</h4>
-            <p class="meta"><b>오케스트라 협연</b><br>작곡가 이안삼 작품</p>
-            <span class="len">3분 28초</span>
+            <p class="meta"><b>오케스트라 협연</b><br>작곡가 이안삼 작품 · 3분 28초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=w9ZAjQvJ84g" target="_blank" rel="noopener">
             <span class="pic">
@@ -1033,8 +1050,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>콜 니드라이 Op.47</h4>
-            <p class="meta"><b>한국백세청춘합창단 창단연주회 · 특별출연</b><br>2025. 11. 14</p>
-            <span class="len">10분 17초</span>
+            <p class="meta"><b>한국백세청춘합창단 창단연주회 · 특별출연</b><br>2025. 11. 14 · 10분 17초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=_BXnZWCbqUk" target="_blank" rel="noopener">
             <span class="pic">
@@ -1042,8 +1058,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>하이든 첼로협주곡 — 리허설</h4>
-            <p class="meta"><b>Orquesta del Ampordá · 스페인</b><br>Soloist Youngeun Kim</p>
-            <span class="len">리허설</span>
+            <p class="meta"><b>Orquesta del Ampordá · 스페인</b><br>Soloist Youngeun Kim · 리허설</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=AbbXlPj0bDI" target="_blank" rel="noopener">
             <span class="pic">
@@ -1052,6 +1067,22 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
             </span>
             <h4>쇼스타코비치 첼로협주곡 1번</h4>
             <p class="meta"><b>하르키우 필하모닉 · 지휘 유리 얀코</b><br>2019. 1. 26 · 우크라이나</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=y2ZvxigB03U" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/y2ZvxigB03U/hqdefault.jpg" alt="이안삼 〈금빛날개〉 첼로 협주곡 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>이안삼 〈금빛날개〉 첼로 협주곡</h4>
+            <p class="meta"><b>밀레니엄심포니오케스트라 · 지휘 서희태</b><br>2016. 8. 23 예술의전당 콘서트홀 · 3분 49초</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=6C_KsfcWD0c" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/6C_KsfcWD0c/hqdefault.jpg" alt="이안삼 〈내 고향〉 첼로 협주곡 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>이안삼 〈내 고향〉 첼로 협주곡</h4>
+            <p class="meta"><b>밀레니엄심포니오케스트라 · 지휘 서희태</b><br>2016. 8. 23 예술의전당 콘서트홀 · 4분 3초</p>
           </a>
         </div>
       </div>
@@ -1068,8 +1099,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>2021 첼로 독주회 하이라이트</h4>
-            <p class="meta"><b>하이든 협주곡 1·2번 · 스트라빈스키 Suite Italienne · 비탈리 샤콘</b><br>2021. 6. 20</p>
-            <span class="len">32초</span>
+            <p class="meta"><b>하이든 협주곡 1·2번 · 스트라빈스키 Suite Italienne · 비탈리 샤콘</b><br>2021. 6. 20 · 32초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=rWxDQ7QFFbA" target="_blank" rel="noopener">
             <span class="pic">
@@ -1077,8 +1107,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>베토벤 첼로소나타 3번 A장조 Op.69</h4>
-            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 예술의전당 인춘아트홀</p>
-            <span class="len">22분</span>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 예술의전당 인춘아트홀 · 22분</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=fEm6PmgbxHg" target="_blank" rel="noopener">
             <span class="pic">
@@ -1086,8 +1115,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>몬티 〈차르다시〉</h4>
-            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
-            <span class="len">4분 40초</span>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀 · 4분 40초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=a3FbYIvHTjY" target="_blank" rel="noopener">
             <span class="pic">
@@ -1119,8 +1147,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>블로흐 무반주 첼로 모음곡 1번</h4>
-            <p class="meta"><b>무반주 첼로</b><br>2025. 12. 18 인춘아트홀</p>
-            <span class="len">10분 35초</span>
+            <p class="meta"><b>무반주 첼로</b><br>2025. 12. 18 인춘아트홀 · 10분 35초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=ietxDPhMW38" target="_blank" rel="noopener">
             <span class="pic">
@@ -1136,7 +1163,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
       <div class="perf-block reveal">
         <div class="perf-block-head">
           <h3>실내악 <em>Chamber Music</em></h3>
-          <span>6 Performances</span>
+          <span>9 Performances</span>
         </div>
         <div class="perf-grid">
           <a class="perf" href="https://www.youtube.com/watch?v=jMbP8fIRGPY" target="_blank" rel="noopener">
@@ -1145,8 +1172,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>모차르트 피아노사중주 1번 g단조 K.478</h4>
-            <p class="meta"><b>앙상블 오름 · 바이올린 윤혜림 · 비올라 이미자 · 피아노 김용희</b><br>2013. 8. 24 창단연주회</p>
-            <span class="len">23분 22초</span>
+            <p class="meta"><b>앙상블 오름 · 바이올린 윤혜림 · 비올라 이미자 · 피아노 김용희</b><br>2013. 8. 24 창단연주회 · 23분 22초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=PsML_tEm-ug" target="_blank" rel="noopener">
             <span class="pic">
@@ -1154,8 +1180,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>브람스 피아노사중주 1번 g단조 Op.25 · 1부</h4>
-            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
-            <span class="len">35분 23초</span>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회 · 35분 23초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=ClQAAmiATz4" target="_blank" rel="noopener">
             <span class="pic">
@@ -1163,8 +1188,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>브람스 피아노사중주 1번 Op.25 · 2부</h4>
-            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
-            <span class="len">3분 46초</span>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회 · 3분 46초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=IaNcwfX_OWY" target="_blank" rel="noopener">
             <span class="pic">
@@ -1172,8 +1196,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>유온 피아노사중주를 위한 랩소디 1번 Op.37</h4>
-            <p class="meta"><b>앙상블 오름 · 국내 초연</b><br>2013. 8. 24 창단연주회</p>
-            <span class="len">16분 51초</span>
+            <p class="meta"><b>앙상블 오름 · 국내 초연</b><br>2013. 8. 24 창단연주회 · 16분 51초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=9XECLvdH2Ys" target="_blank" rel="noopener">
             <span class="pic">
@@ -1181,8 +1204,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>앙코르 〈My Way〉</h4>
-            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
-            <span class="len">5분 39초</span>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회 · 5분 39초</p>
           </a>
           <a class="perf" href="https://www.youtube.com/watch?v=Alf_-Gam5RA" target="_blank" rel="noopener">
             <span class="pic">
@@ -1190,8 +1212,64 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
               <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             </span>
             <h4>향기 트리오 · ‘평안을 너에게 주노라’</h4>
-            <p class="meta"><b>구리시향 · 바이올린 김정길 · 피아노 손영경</b><br>제9회 정기연주회 앙코르</p>
-            <span class="len">3분 33초</span>
+            <p class="meta"><b>구리시향 · 바이올린 김정길 · 피아노 손영경</b><br>제9회 정기연주회 앙코르 · 3분 33초</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=RQHUHgFcad0" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/RQHUHgFcad0/hqdefault.jpg" alt="피아노 듀오 〈달빛 아래 하숙생〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>피아노 듀오 〈달빛 아래 하숙생〉</h4>
+            <p class="meta"><b>첼로 김영은 · 피아노 서지우 · 편곡 김명종</b><br>2025. 10. 31 수원대 음악테크놀로지대학 AI 융합 음악회 · 6분 9초</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=rnElWhe-zXs" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/rnElWhe-zXs/hqdefault.jpg" alt="실내악 앙상블 〈Smooth Criminal〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>실내악 앙상블 〈Smooth Criminal〉</h4>
+            <p class="meta"><b>K-클래식 소울 헌터스 · WA 앙상블</b><br>2025. 10. 31 AI 융합 음악회 · 3분 40초</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=nSpx9slCWAk" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/nSpx9slCWAk/hqdefault.jpg" alt="실내악 앙상블 〈Golden〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>실내악 앙상블 〈Golden〉</h4>
+            <p class="meta"><b>K-클래식 소울 헌터스 · WA 앙상블</b><br>2025. 10. 31 AI 융합 음악회 · 3분 38초</p>
+          </a>
+        </div>
+      </div>
+
+      <div class="perf-block reveal">
+        <div class="perf-block-head">
+          <h3>무대·영상 기록 <em>Stage &amp; Media</em></h3>
+          <span>3 Records</span>
+        </div>
+        <div class="perf-grid">
+          <a class="perf" href="https://www.youtube.com/watch?v=S_UGJOAEaFE" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/S_UGJOAEaFE/hqdefault.jpg" alt="불후의 가곡 Ⅱ ‘희망을 노래하다’ · 1부 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>불후의 가곡 Ⅱ ‘희망을 노래하다’ · 1부</h4>
+            <p class="meta"><b>밀레니엄심포니오케스트라 · 지휘 최영선 · 첼로</b><br>2020. 11. 8 예술의전당 콘서트홀 · 1시간 6분</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=W_zoWkEbfn0" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/W_zoWkEbfn0/hqdefault.jpg" alt="불후의 가곡 Ⅱ ‘희망을 노래하다’ · 2부 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>불후의 가곡 Ⅱ ‘희망을 노래하다’ · 2부</h4>
+            <p class="meta"><b>밀레니엄심포니오케스트라 · 지휘 최영선 · 첼로</b><br>2020. 11. 8 예술의전당 콘서트홀 · 1시간 10분</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=WdH9ItLNvwM" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/WdH9ItLNvwM/hqdefault.jpg" alt="UW Meany Hall 첼로 리사이틀 소개 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>UW Meany Hall 첼로 리사이틀 소개</h4>
+            <p class="meta"><b>시애틀 한인 라디오 (Radio Hankook) 보도</b><br>2014. 3. 18 · 미국 시애틀 · 22분</p>
           </a>
         </div>
       </div>
