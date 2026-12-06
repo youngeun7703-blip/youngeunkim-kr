@@ -274,6 +274,37 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 .video-more a:hover{color:var(--burgundy)}
 .video-more a span{font-family:var(--display);font-size:12px;color:var(--gold);letter-spacing:.1em}
 
+/* ---------- wide cards: recital full performances ---------- */
+.video-grid--wide{grid-template-columns:repeat(3,1fr)}
+.vcard--wide .stage{aspect-ratio:16/9}
+.vcard--wide .stage img{object-position:50% 42%}
+.video-group{margin-top:clamp(30px,4vw,46px)}
+.video-group:first-of-type{margin-top:clamp(34px,4.5vw,54px)}
+.video-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.video-group-head h3{font-family:var(--serif);font-size:clamp(17px,1.6vw,20px);font-weight:400;letter-spacing:-0.02em}
+.video-group-head span{font-family:var(--display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- performance archive ---------- */
+.perf-block{margin-top:clamp(36px,4.6vw,56px)}
+.perf-block:first-of-type{margin-top:0}
+.perf-block-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:clamp(20px,2.4vw,28px)}
+.perf-block-head h3{font-family:var(--serif);font-size:clamp(19px,1.9vw,24px);font-weight:400;letter-spacing:-0.02em}
+.perf-block-head h3 em{font-family:var(--display);font-style:italic;color:var(--gold);font-size:.7em;margin-left:10px;letter-spacing:.04em}
+.perf-block-head span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);flex:none}
+.perf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,26px)}
+.perf{display:block;min-width:0}
+.perf .pic{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#12100e;box-shadow:0 18px 34px -30px rgba(36,31,28,.7)}
+.perf .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;opacity:.94;transition:transform 1s var(--ease),opacity .4s}
+.perf:hover .pic img{transform:scale(1.04);opacity:1}
+.perf .pl{position:absolute;right:9px;bottom:9px;z-index:2;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(28,24,21,.7);border:1px solid rgba(247,242,232,.38);transition:background .3s}
+.perf:hover .pl{background:rgba(109,29,41,.9)}
+.perf .pl svg{width:9px;height:9px;fill:var(--ivory-2);margin-left:1px}
+.perf h4{font-family:var(--serif);font-size:14.5px;font-weight:400;margin:12px 0 0;line-height:1.55;letter-spacing:-0.01em;color:var(--ink);word-break:keep-all}
+.perf .meta{margin:6px 0 0;font-size:11.8px;line-height:1.7;color:var(--muted);word-break:keep-all}
+.perf .meta b{font-weight:400;color:var(--ink-soft)}
+.perf .len{display:inline-block;margin-top:8px;font-family:var(--display);font-size:10.5px;letter-spacing:.12em;color:var(--gold)}
+.perf-note{margin:clamp(30px,3.6vw,44px) 0 0;font-size:12px;color:var(--muted);letter-spacing:.02em}
+
 /* ---------- recital ---------- */
 .recital{background:radial-gradient(120% 90% at 12% 0%,#2c2320 0%,var(--dark) 58%,#141110 100%);color:var(--stone-2);position:relative;overflow:hidden}
 .recital::before{
@@ -489,6 +520,20 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   .contact-grid{margin-top:20px}
   .section{padding:64px 0}
 }
+/* performance archive responsive */
+@media (max-width:1080px){
+  .perf-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:760px){
+  .perf-grid{grid-template-columns:repeat(2,1fr)}
+  .video-group-head{flex-wrap:wrap;gap:6px}
+}
+@media (max-width:600px){
+  .perf-grid{gap:12px}
+  .perf h4{font-size:13.5px}
+  .perf .meta{font-size:11px}
+  .perf-block-head{flex-wrap:wrap;gap:6px}
+}
 </style>
 </head>
 <body>
@@ -503,6 +548,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
     <nav class="nav" aria-label="주 메뉴">
       <a href="#videos">영상</a>
       <a href="#recital">독주회</a>
+      <a href="#archive-perf">연주 아카이브</a>
       <a href="#teaching">교육</a>
       <a href="#archive">지난 공연</a>
       <a href="#bio">약력</a>
@@ -519,10 +565,11 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 <div class="mobile-nav" id="mobileNav" aria-hidden="true">
   <a href="#videos">영상 <small>01</small></a>
   <a href="#recital">독주회 <small>02</small></a>
-  <a href="#teaching">교육 <small>03</small></a>
-  <a href="#archive">지난 공연 <small>04</small></a>
-  <a href="#bio">약력 <small>05</small></a>
-  <a href="#contact">문의 <small>06</small></a>
+  <a href="#archive-perf">연주 아카이브 <small>03</small></a>
+  <a href="#teaching">교육 <small>04</small></a>
+  <a href="#archive">지난 공연 <small>05</small></a>
+  <a href="#bio">약력 <small>06</small></a>
+  <a href="#contact">문의 <small>07</small></a>
   <p class="m-foot">youngeun_Kim@hotmail.com</p>
 </div>
 
@@ -583,7 +630,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
         <div>
           <p class="eyebrow">01 — Latest Performances</p>
           <h2>무대의 순간들</h2>
-          <p class="lead">2026년 11월 28일 예술의전당 인춘아트홀에서 열린 독주회 〈Cello in Motion〉의 실황을 비롯해, 최근의 연주를 영상으로 모았습니다. 카드를 누르면 그 자리에서 재생됩니다.</p>
+          <p class="lead">2026년 11월 28일 예술의전당 인춘아트홀, 독주회 〈Cello in Motion〉의 전곡 실황을 본 프로그램 6곡과 앵콜 3곡으로 나누어 담았습니다. 카드를 누르면 그 자리에서 재생됩니다.</p>
         </div>
         <a class="more" href="https://www.youtube.com/@김영은cello" target="_blank" rel="noopener">
           유튜브 채널 전체 보기
@@ -591,100 +638,147 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
         </a>
       </div>
 
-      <div class="video-grid">
-        <figure class="vcard reveal" data-video="mEhBNi0Ngv8" data-title="Mark Summer 〈Julie-O〉">
-          <button class="stage" type="button" aria-label="Mark Summer 줄리-오 영상 재생">
-            <img src="assets/img/yt-julieo-stage.jpg" width="720" height="1280" alt="마크 서머 〈Julie-O〉 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">01</span>
-            <h3>Julie-O</h3>
-            <span class="composer">Mark Summer · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/mEhBNi0Ngv8" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
+      <div class="video-group reveal">
+        <div class="video-group-head">
+          <h3>본프로그램</h3>
+          <span>Six Works · Live</span>
+        </div>
+        <div class="video-grid video-grid--wide">
+          <figure class="vcard vcard--wide" data-video="oIKPeLe-GWI" data-title="Vivaldi · 사계 중 ‘겨울’">
+            <button class="stage" type="button" aria-label="사계 중 ‘겨울’ 영상 재생">
+              <img src="https://i.ytimg.com/vi/oIKPeLe-GWI/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 사계 중 ‘겨울’ 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">9:08</span>
+            </button>
+            <figcaption>
+              <span class="idx">01</span>
+              <h3>사계 중 ‘겨울’</h3>
+              <span class="composer">Vivaldi · 전 악장 · 첼로 · 피아노</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=oIKPeLe-GWI" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="F2zvMxczp7Y" data-title="Debussy · 첼로 소나타 D단조">
+            <button class="stage" type="button" aria-label="첼로 소나타 D단조 영상 재생">
+              <img src="https://i.ytimg.com/vi/F2zvMxczp7Y/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 첼로 소나타 D단조 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">11:08</span>
+            </button>
+            <figcaption>
+              <span class="idx">02</span>
+              <h3>첼로 소나타 D단조</h3>
+              <span class="composer">Debussy · 전 악장 · L.135</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=F2zvMxczp7Y" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="MbREBQ8pPHI" data-title="Paganini · 〈모세〉 변주곡">
+            <button class="stage" type="button" aria-label="〈모세〉 변주곡 영상 재생">
+              <img src="https://i.ytimg.com/vi/MbREBQ8pPHI/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 〈모세〉 변주곡 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">6:26</span>
+            </button>
+            <figcaption>
+              <span class="idx">03</span>
+              <h3>〈모세〉 변주곡</h3>
+              <span class="composer">Paganini · arr. P. Fournier</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=MbREBQ8pPHI" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="igKLUfz2MTs" data-title="Cassadó · 레키에브로스 D장조">
+            <button class="stage" type="button" aria-label="레키에브로스 D장조 영상 재생">
+              <img src="https://i.ytimg.com/vi/igKLUfz2MTs/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 레키에브로스 D장조 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">5:00</span>
+            </button>
+            <figcaption>
+              <span class="idx">04</span>
+              <h3>레키에브로스 D장조</h3>
+              <span class="composer">Cassadó · Requiebros</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=igKLUfz2MTs" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="wWv4vmeJscc" data-title="Mark Summer · Julie-O">
+            <button class="stage" type="button" aria-label="Julie-O 영상 재생">
+              <img src="https://i.ytimg.com/vi/wWv4vmeJscc/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 Julie-O 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">3:56</span>
+            </button>
+            <figcaption>
+              <span class="idx">05</span>
+              <h3>Julie-O</h3>
+              <span class="composer">Mark Summer · 무반주 첼로</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=wWv4vmeJscc" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="N6SGwrwh-uo" data-title="Piazzolla · Le Grand Tango">
+            <button class="stage" type="button" aria-label="Le Grand Tango 영상 재생">
+              <img src="https://i.ytimg.com/vi/N6SGwrwh-uo/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 Le Grand Tango 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">10:22</span>
+            </button>
+            <figcaption>
+              <span class="idx">06</span>
+              <h3>Le Grand Tango</h3>
+              <span class="composer">Piazzolla · 첼로 · 피아노</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=N6SGwrwh-uo" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
 
-        <figure class="vcard reveal" data-video="-JrmIUquuu0" data-title="비발디 〈사계〉 중 '겨울'">
-          <button class="stage" type="button" aria-label="비발디 사계 겨울 영상 재생">
-            <img src="assets/img/yt-winter.jpg" width="720" height="1280" alt="비발디 〈사계〉 중 겨울 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">02</span>
-            <h3>사계 중 ‘겨울’</h3>
-            <span class="composer">A. Vivaldi · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/-JrmIUquuu0" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
-
-        <figure class="vcard reveal" data-video="UiabRQaH-tI" data-title="드뷔시 첼로 소나타">
-          <button class="stage" type="button" aria-label="드뷔시 첼로 소나타 영상 재생">
-            <img src="assets/img/yt-debussy.jpg" width="720" height="1280" alt="드뷔시 첼로와 피아노를 위한 소나타 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">03</span>
-            <h3>첼로 소나타 D단조</h3>
-            <span class="composer">C. Debussy · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/UiabRQaH-tI" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
-
-        <figure class="vcard reveal" data-video="vsPdOBoLGcA" data-title="파가니니 〈모세〉 변주곡">
-          <button class="stage" type="button" aria-label="파가니니 모세 변주곡 영상 재생">
-            <img src="assets/img/yt-paganini.jpg" width="720" height="1280" alt="파가니니 모세 주제에 의한 변주곡 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">04</span>
-            <h3>〈모세〉 변주곡</h3>
-            <span class="composer">N. Paganini · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/vsPdOBoLGcA" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
-
-        <figure class="vcard reveal" data-video="mH52jL28Oj0" data-title="카사도 〈레퀴에브로스〉">
-          <button class="stage" type="button" aria-label="카사도 레퀴에브로스 영상 재생">
-            <img src="assets/img/yt-cassado.jpg" width="720" height="1280" alt="카사도 레퀴에브로스 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">05</span>
-            <h3>레퀴에브로스</h3>
-            <span class="composer">G. Cassadó · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/mH52jL28Oj0" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
-
-        <figure class="vcard reveal" data-video="c9UGraJoan4" data-title="피아졸라 〈Le Grand Tango〉">
-          <button class="stage" type="button" aria-label="피아졸라 르 그랑 탱고 영상 재생">
-            <img src="assets/img/yt-tango.jpg" width="720" height="1280" alt="피아졸라 르 그랑 탱고 무대 영상" loading="lazy">
-            <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-            <span class="dur">Shorts</span>
-          </button>
-          <figcaption>
-            <span class="idx">06</span>
-            <h3>Le Grand Tango</h3>
-            <span class="composer">A. Piazzolla · 무대 실황</span>
-          <a class="vlink" href="https://www.youtube.com/shorts/c9UGraJoan4" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-          </figcaption>
-        </figure>
+      <div class="video-group reveal">
+        <div class="video-group-head">
+          <h3>앵콜</h3>
+          <span>Encore · Three</span>
+        </div>
+        <div class="video-grid video-grid--wide">
+          <figure class="vcard vcard--wide" data-video="fxXJeO2rh38" data-title="As One · Day by Day">
+            <button class="stage" type="button" aria-label="Day by Day 영상 재생">
+              <img src="https://i.ytimg.com/vi/fxXJeO2rh38/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 Day by Day 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">4:04</span>
+            </button>
+            <figcaption>
+              <span class="idx">07</span>
+              <h3>Day by Day</h3>
+              <span class="composer">As One · 애즈원 · 첼로 · 피아노</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=fxXJeO2rh38" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="WagEI4z6Rbs" data-title="R. Schumann · 헌정 Widmung">
+            <button class="stage" type="button" aria-label="헌정 Widmung 영상 재생">
+              <img src="https://i.ytimg.com/vi/WagEI4z6Rbs/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 헌정 Widmung 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">2:20</span>
+            </button>
+            <figcaption>
+              <span class="idx">08</span>
+              <h3>헌정 Widmung</h3>
+              <span class="composer">R. Schumann · 첼로 · 피아노</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=WagEI4z6Rbs" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+          <figure class="vcard vcard--wide" data-video="r6MhoWziruM" data-title="IU · 그대라는 시">
+            <button class="stage" type="button" aria-label="그대라는 시 영상 재생">
+              <img src="https://i.ytimg.com/vi/r6MhoWziruM/hqdefault.jpg" width="480" height="360" alt="김영은 첼로 독주회 〈Cello in Motion〉 그대라는 시 실황" loading="lazy">
+              <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+              <span class="dur">3:22</span>
+            </button>
+            <figcaption>
+              <span class="idx">09</span>
+              <h3>그대라는 시</h3>
+              <span class="composer">IU · 아이유 · 호텔 델루나 OST</span>
+              <a class="vlink" href="https://www.youtube.com/watch?v=r6MhoWziruM" target="_blank" rel="noopener">YouTube에서 보기 <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
 
       <div class="video-more reveal">
         <p>Channel</p>
         <ul>
           <li><a href="https://www.youtube.com/shorts/m-iwSuvoNH4" target="_blank" rel="noopener">비발디 〈여름〉 3악장 첼로 속주 <span>50″</span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=fSkmRspTyYQ" target="_blank" rel="noopener">슈만 〈헌정〉 첼로 &amp; 피아노 <span>1′41″</span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=HSztgiFWjNE" target="_blank" rel="noopener">애즈원 〈Day by Day〉 앙코르 <span>3′43″</span></a></li>
           <li><a href="https://www.youtube.com/shorts/Z9dKqzGIG68" target="_blank" rel="noopener">토요일 합주 브이로그 <span>Shorts</span></a></li>
-          <li><a href="https://www.youtube.com/shorts/a2iHEcL2LF8" target="_blank" rel="noopener">음악인들의 AI 사용법 <span>Shorts</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/a2iHEcL2LF8" target="_blank" rel="noopener">음악인의 AI 사용법 <span>Shorts</span></a></li>
         </ul>
         <a class="more" href="https://www.instagram.com/kimyoungeun2799/reels/" target="_blank" rel="noopener">
           인스타그램 릴스
@@ -876,12 +970,242 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
     </div>
   </section>
 
-  <!-- ============ 03 TEACHING ============ -->
+  <!-- ============ 03 PERFORMANCE ARCHIVE ============ -->
+  <section class="section section--stone" id="archive-perf">
+    <div class="shell">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">03 — Performance Archive</p>
+          <h2>대표 연주 아카이브</h2>
+          <p class="lead">오케스트라 협연과 독주회, 실내악 무대에서 남긴 대표 연주 21편을 모았습니다. 카드를 누르면 유튜브에서 그대로 재생됩니다.</p>
+        </div>
+        <a class="more" href="https://www.youtube.com/@김영은cello" target="_blank" rel="noopener">
+          김영은 cello 채널
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <div class="perf-block reveal">
+        <div class="perf-block-head">
+          <h3>협연 <em>Concerto</em></h3>
+          <span>7 Performances</span>
+        </div>
+        <div class="perf-grid">
+          <a class="perf" href="https://www.youtube.com/watch?v=d4uR0zi6Ew8" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/d4uR0zi6Ew8/hqdefault.jpg" alt="드보르자크 첼로협주곡 b단조 Op.104 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>드보르자크 첼로협주곡 b단조 Op.104</h4>
+            <p class="meta"><b>밀레니엄 심포니 오케스트라 · 지휘 최영선</b><br>2021. 8. 20 예술의전당 콘서트홀</p>
+            <span class="len">41분</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=QZZ584KPZK0" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/QZZ584KPZK0/hqdefault.jpg" alt="엘가 첼로협주곡 e단조 Op.85 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>엘가 첼로협주곡 e단조 Op.85</h4>
+            <p class="meta"><b>뉴서울필하모닉오케스트라 · 지휘 박태영</b><br>2017. 7. 12 창단 26주년 기념연주회</p>
+            <span class="len">29분</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=ECMmkxcxsUc" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/ECMmkxcxsUc/hqdefault.jpg" alt="포퍼 〈헝가리안 랩소디〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>포퍼 〈헝가리안 랩소디〉</h4>
+            <p class="meta"><b>군포 프라임 필하모닉 · 지휘 자코모 로프리에노</b><br>한경arteTV 중계</p>
+            <span class="len">8분 8초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=2c_En7XRuTQ" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/2c_En7XRuTQ/hqdefault.jpg" alt="이안삼 작곡 〈금빛날개 Golden Wings〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>이안삼 작곡 〈금빛날개 Golden Wings〉</h4>
+            <p class="meta"><b>오케스트라 협연</b><br>작곡가 이안삼 작품</p>
+            <span class="len">3분 28초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=w9ZAjQvJ84g" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/w9ZAjQvJ84g/hqdefault.jpg" alt="콜 니드라이 Op.47 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>콜 니드라이 Op.47</h4>
+            <p class="meta"><b>한국백세청춘합창단 창단연주회 · 특별출연</b><br>2025. 11. 14</p>
+            <span class="len">10분 17초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=_BXnZWCbqUk" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/_BXnZWCbqUk/hqdefault.jpg" alt="하이든 첼로협주곡 — 리허설 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>하이든 첼로협주곡 — 리허설</h4>
+            <p class="meta"><b>Orquesta del Ampordá · 스페인</b><br>Soloist Youngeun Kim</p>
+            <span class="len">리허설</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=AbbXlPj0bDI" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/AbbXlPj0bDI/hqdefault.jpg" alt="쇼스타코비치 첼로협주곡 1번 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>쇼스타코비치 첼로협주곡 1번</h4>
+            <p class="meta"><b>하르키우 필하모닉 · 지휘 유리 얀코</b><br>2019. 1. 26 · 우크라이나</p>
+          </a>
+        </div>
+      </div>
+
+      <div class="perf-block reveal">
+        <div class="perf-block-head">
+          <h3>독주회 <em>Recital</em></h3>
+          <span>8 Performances</span>
+        </div>
+        <div class="perf-grid">
+          <a class="perf" href="https://www.youtube.com/watch?v=DKZfM8uEYtM" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/DKZfM8uEYtM/hqdefault.jpg" alt="2021 첼로 독주회 하이라이트 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>2021 첼로 독주회 하이라이트</h4>
+            <p class="meta"><b>하이든 협주곡 1·2번 · 스트라빈스키 Suite Italienne · 비탈리 샤콘</b><br>2021. 6. 20</p>
+            <span class="len">32초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=rWxDQ7QFFbA" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/rWxDQ7QFFbA/hqdefault.jpg" alt="베토벤 첼로소나타 3번 A장조 Op.69 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>베토벤 첼로소나타 3번 A장조 Op.69</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 예술의전당 인춘아트홀</p>
+            <span class="len">22분</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=fEm6PmgbxHg" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/fEm6PmgbxHg/hqdefault.jpg" alt="몬티 〈차르다시〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>몬티 〈차르다시〉</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
+            <span class="len">4분 40초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=a3FbYIvHTjY" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/a3FbYIvHTjY/hqdefault.jpg" alt="쇼팽 녹턴 2번 E♭장조 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>쇼팽 녹턴 2번 E♭장조</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=PoIbVL1QWLY" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/PoIbVL1QWLY/hqdefault.jpg" alt="마스네 〈타이스의 명상곡〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>마스네 〈타이스의 명상곡〉</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=Pk-f7Mfm2Dk" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/Pk-f7Mfm2Dk/hqdefault.jpg" alt="엘가 〈사랑의 인사〉 Op.12 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>엘가 〈사랑의 인사〉 Op.12</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=NV64ketrZtc" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/NV64ketrZtc/hqdefault.jpg" alt="블로흐 무반주 첼로 모음곡 1번 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>블로흐 무반주 첼로 모음곡 1번</h4>
+            <p class="meta"><b>무반주 첼로</b><br>2025. 12. 18 인춘아트홀</p>
+            <span class="len">10분 35초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=ietxDPhMW38" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/ietxDPhMW38/hqdefault.jpg" alt="크라이슬러 〈사랑의 기쁨〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>크라이슬러 〈사랑의 기쁨〉</h4>
+            <p class="meta"><b>피아노 이성은</b><br>2025. 12. 18 인춘아트홀</p>
+          </a>
+        </div>
+      </div>
+
+      <div class="perf-block reveal">
+        <div class="perf-block-head">
+          <h3>실내악 <em>Chamber Music</em></h3>
+          <span>6 Performances</span>
+        </div>
+        <div class="perf-grid">
+          <a class="perf" href="https://www.youtube.com/watch?v=jMbP8fIRGPY" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/jMbP8fIRGPY/hqdefault.jpg" alt="모차르트 피아노사중주 1번 g단조 K.478 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>모차르트 피아노사중주 1번 g단조 K.478</h4>
+            <p class="meta"><b>앙상블 오름 · 바이올린 윤혜림 · 비올라 이미자 · 피아노 김용희</b><br>2013. 8. 24 창단연주회</p>
+            <span class="len">23분 22초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=PsML_tEm-ug" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/PsML_tEm-ug/hqdefault.jpg" alt="브람스 피아노사중주 1번 g단조 Op.25 · 1부 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>브람스 피아노사중주 1번 g단조 Op.25 · 1부</h4>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
+            <span class="len">35분 23초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=ClQAAmiATz4" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/ClQAAmiATz4/hqdefault.jpg" alt="브람스 피아노사중주 1번 Op.25 · 2부 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>브람스 피아노사중주 1번 Op.25 · 2부</h4>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
+            <span class="len">3분 46초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=IaNcwfX_OWY" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/IaNcwfX_OWY/hqdefault.jpg" alt="유온 피아노사중주를 위한 랩소디 1번 Op.37 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>유온 피아노사중주를 위한 랩소디 1번 Op.37</h4>
+            <p class="meta"><b>앙상블 오름 · 국내 초연</b><br>2013. 8. 24 창단연주회</p>
+            <span class="len">16분 51초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=9XECLvdH2Ys" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/9XECLvdH2Ys/hqdefault.jpg" alt="앙코르 〈My Way〉 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>앙코르 〈My Way〉</h4>
+            <p class="meta"><b>앙상블 오름</b><br>2013. 8. 24 창단연주회</p>
+            <span class="len">5분 39초</span>
+          </a>
+          <a class="perf" href="https://www.youtube.com/watch?v=Alf_-Gam5RA" target="_blank" rel="noopener">
+            <span class="pic">
+              <img src="https://i.ytimg.com/vi/Alf_-Gam5RA/hqdefault.jpg" alt="향기 트리오 · ‘평안을 너에게 주노라’ 연주 영상" loading="lazy" width="480" height="360">
+              <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </span>
+            <h4>향기 트리오 · ‘평안을 너에게 주노라’</h4>
+            <p class="meta"><b>구리시향 · 바이올린 김정길 · 피아노 손영경</b><br>제9회 정기연주회 앙코르</p>
+            <span class="len">3분 33초</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="perf-note reveal">공연 실황을 촬영·공개한 영상 가운데 첼로 김영은의 연주로 확인된 것만 실었습니다. 영상의 공개 상태는 각 채널의 사정에 따라 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 TEACHING ============ -->
   <section class="section" id="teaching">
     <div class="shell">
       <div class="section-head reveal">
         <div>
-          <p class="eyebrow">03 — Teaching</p>
+          <p class="eyebrow">04 — Teaching</p>
           <h2>소리를 만들고,<br>음악가의 시야를 넓히다</h2>
           <p class="lead">수원대학교 관현악과와 일반대학원 음악학과에서 실기와 해석, 합주와 현장 경험을 아우르는 교육을 이어갑니다.</p>
         </div>
@@ -943,7 +1267,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
     <div class="shell">
       <div class="section-head reveal">
         <div>
-          <p class="eyebrow">04 — Archive</p>
+          <p class="eyebrow">05 — Archive</p>
           <h2>지나온 무대</h2>
           <p class="lead">예술의전당을 중심으로 이어온 독주회의 기록입니다. 포스터를 누르면 크게 볼 수 있습니다.</p>
         </div>
@@ -1005,7 +1329,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
     <div class="shell">
       <div class="bio-grid">
         <aside class="bio-side reveal">
-          <p class="eyebrow">05 — Biography</p>
+          <p class="eyebrow">06 — Biography</p>
           <h2 style="font-size:clamp(2rem,3.4vw,2.9rem);font-weight:200;margin-top:14px;line-height:1.32">무대 위의 깊이,<br>음악을 향한 탐구</h2>
           <img class="portrait-small" src="assets/img/portrait-square.jpg" width="600" height="600" alt="첼리스트 김영은" loading="lazy">
           <p class="signature">Youngeun Kim</p>
@@ -1061,7 +1385,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   <!-- ============ 06 CONTACT ============ -->
   <section class="section contact" id="contact">
     <div class="shell">
-      <p class="eyebrow">06 — Contact</p>
+      <p class="eyebrow">07 — Contact</p>
       <div class="contact-grid">
         <div class="reveal">
           <h2>음악으로 <em>만나요.</em></h2>
@@ -1152,7 +1476,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   }
 
   /* active nav link */
-  var sections = ['videos','recital','teaching','archive','bio','contact'].map(function(id){ return document.getElementById(id); });
+  var sections = ['videos','recital','archive-perf','teaching','archive','bio','contact'].map(function(id){ return document.getElementById(id); });
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
   if ('IntersectionObserver' in window){
     var spy = new IntersectionObserver(function(entries){
