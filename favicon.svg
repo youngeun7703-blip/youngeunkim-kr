@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="김영은 Youngeun Kim">
+  <rect width="64" height="64" fill="#1c1815"/>
+  <rect x="3.5" y="3.5" width="57" height="57" fill="none" stroke="#b08d57" stroke-width="1"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="28" font-style="italic" fill="#f7f2e8">yk</text>
+  <circle cx="32" cy="47.5" r="1.4" fill="#b08d57"/>
+</svg>
