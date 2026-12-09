@@ -206,7 +206,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 .menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
 .mobile-nav{
   position:fixed;inset:0;z-index:99;background:var(--ivory);display:none;
-  padding:110px var(--pad) 40px;flex-direction:column;gap:6px;
+  padding:110px var(--pad) 40px;flex-direction:column;gap:6px;overflow-y:auto;-webkit-overflow-scrolling:touch;
 }
 .mobile-nav.is-open{display:flex}
 .mobile-nav a{font-family:var(--serif);font-size:26px;font-weight:300;padding:14px 0;border-bottom:1px solid var(--line-soft);display:flex;justify-content:space-between;align-items:center}
