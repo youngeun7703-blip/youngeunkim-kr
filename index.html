@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김영은 | 첼리스트 · 수원대학교 음악대학 교수</title>
-<meta name="description" content="첼리스트 김영은의 공식 홈페이지. 2026 독주회 〈Cello in Motion〉 전곡 실황 영상과 협연·독주회·실내악 대표 연주 아카이브, 수원대학교 관현악과·일반대학원 음악학과의 교육 활동과 약력, 앙상블(ATME·럿거스 콰르텟), 문의 안내.">
+<meta name="description" content="첼리스트 김영은의 공식 홈페이지. 2026년 12월 14일 수원대학교 음악테크놀로지대학 콘서트홀 〈정조와 공자의 만남〉 공연 소식과, 2026 독주회 〈Cello in Motion〉 전곡 실황 영상·협연·독주회·실내악 대표 연주 아카이브, 교육 활동과 약력, 문의 안내.">
 <meta name="author" content="김영은">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://youngeunkim.kr/">
@@ -67,6 +67,39 @@
       "name": "럿거스 콰르텟 (Rutgers String Quartet)",
       "description": "Rutgers 뉴저지 주립대학교 출신 음악가들이 결성한 현악 4중주단.",
       "member": { "@id": "https://youngeunkim.kr/#artist" }
+    },
+    {
+      "@type": "MusicEvent",
+      "@id": "https://youngeunkim.kr/#event-20261214",
+      "name": "정조와 공자의 만남 — 한·중 전통음악 교류 무대",
+      "startDate": "2026-12-14T15:30:00+09:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "isAccessibleForFree": true,
+      "description": "수원대학교 음악테크놀로지대학과 중국 공자박물관이 함께 여는 한·중 전통음악 교류 무대. 제1부 「정조의 효」(수원대학교 국악과 국악 헤리티지 연주단), 제2부 「공자의 예」(공자박물관 소소악단). 2027년 4월 본공연의 사전 쇼케이스.",
+      "image": "https://youngeunkim.kr/assets/img/concert-20261214-poster.jpg",
+      "url": "https://youngeunkim.kr/#news",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "수원대학교 음악테크놀로지대학 콘서트홀",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "와우안길 17",
+          "addressLocality": "화성시",
+          "addressRegion": "경기도",
+          "addressCountry": "KR"
+        }
+      },
+      "performer": [
+        { "@type": "MusicGroup", "name": "수원대학교 국악과 국악 헤리티지 연주단" },
+        { "@type": "MusicGroup", "name": "중국 공자박물관 소소악단" }
+      ],
+      "organizer": {
+        "@type": "CollegeOrUniversity",
+        "name": "수원대학교 음악테크놀로지대학",
+        "url": "https://www.suwon.ac.kr/"
+      },
+      "director": { "@id": "https://youngeunkim.kr/#artist" }
     }
   ]
 }
@@ -461,6 +494,34 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 .footer a:hover{color:var(--gold-soft)}
 .footer .mark{font-family:var(--display);letter-spacing:.26em;text-transform:uppercase;font-size:10.5px}
 
+/* ---------- concert news ---------- */
+.news{background:linear-gradient(180deg,var(--stone-2) 0%,var(--ivory) 74%)}
+.news .tag--now{
+  flex:none;color:var(--burgundy);border-color:rgba(109,29,41,.32);background:rgba(109,29,41,.045);
+  font-size:12px;letter-spacing:.08em;text-transform:none;padding:8px 16px;
+}
+.news-top{display:grid;grid-template-columns:.66fr 1.34fr;gap:clamp(28px,4.8vw,74px);align-items:start}
+.news-poster{max-width:400px}
+.news-poster .frame{position:relative;overflow:hidden;box-shadow:0 34px 64px -44px rgba(36,31,28,.8)}
+.news-poster img{width:100%;height:auto}
+.news-poster .frame::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(36,31,28,.12);pointer-events:none}
+.news-poster figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:14px;padding-top:10px;border-top:1px solid var(--line);font-family:var(--display);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.news-tagline{margin:0;font-family:var(--serif);font-size:clamp(14.5px,1.5vw,17.5px);font-weight:300;letter-spacing:.03em;color:var(--gold);word-break:keep-all}
+.news-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 26px;margin:22px 0 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.news-facts dt{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.news-facts dd{margin:0;font-size:14px;line-height:1.65;color:var(--ink);word-break:keep-all}
+.news-block{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px;margin-top:26px}
+.news-part{min-width:0;border-top:1px solid var(--line-soft);padding-top:14px}
+.news-part .k{font-family:var(--display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.news-part h3{font-family:var(--serif);font-size:clamp(16.5px,1.6vw,19px);font-weight:400;margin:7px 0 8px;letter-spacing:-0.02em}
+.news-part p{margin:0;font-size:13.5px;line-height:1.9;color:var(--ink-soft);word-break:keep-all}
+.news-note{margin:22px 0 0;font-size:13.5px;line-height:1.95;color:var(--ink-soft);max-width:62ch;word-break:keep-all}
+.news-note+.news-note{margin-top:14px}
+.news-note strong{font-weight:500;color:var(--ink)}
+.news-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.news-foot b{font-weight:400;color:var(--ink-soft)}
+.news-foot .tel{font-family:var(--display);font-size:13.5px;letter-spacing:.08em;color:var(--ink-soft)}
+
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
   .hero-inner{grid-template-columns:1fr .9fr;gap:34px}
@@ -481,6 +542,8 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   .vertical-word{display:none}
   .recital-top{grid-template-columns:1fr;gap:36px}
   .poster-wrap{max-width:300px;margin:0 auto}
+  .news-top{grid-template-columns:1fr;gap:32px}
+  .news-poster{max-width:300px;margin:0 auto;width:100%}
   .teach-grid,.bio-grid,.contact-grid{grid-template-columns:1fr}
   .bio-side{position:static}
   .bio-side .portrait-small{display:none}
@@ -506,6 +569,9 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   .hero-figure .plate{left:16px;right:-6px;top:16px;bottom:-16px}
   .hero-figure figcaption{margin-top:22px;font-size:10px;letter-spacing:.2em}
   .recital-facts{grid-template-columns:1fr 1fr;gap:18px}
+  .news-facts,.news-block{grid-template-columns:1fr}
+  .news-facts{gap:16px;padding:18px 0}
+  .news .section-head .tag--now{align-self:flex-start}
   .work summary{grid-template-columns:34px 1fr 22px;gap:12px;padding:20px 0}
   .work .num{padding-top:2px}
   .program-head{flex-direction:column;align-items:flex-start;gap:6px}
@@ -558,6 +624,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
       <span class="lat">Youngeun&nbsp;Kim · Cellist</span>
     </a>
     <nav class="nav" aria-label="주 메뉴">
+      <a href="#news">공연 소식</a>
       <a href="#videos">영상</a>
       <a href="#recital">독주회</a>
       <a href="#archive-perf">연주 아카이브</a>
@@ -575,6 +642,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
 </header>
 
 <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="#news">공연 소식 <small>NEW</small></a>
   <a href="#videos">영상 <small>01</small></a>
   <a href="#recital">독주회 <small>02</small></a>
   <a href="#archive-perf">연주 아카이브 <small>03</small></a>
@@ -632,6 +700,96 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
           <span>Cellist · Educator</span>
         </figcaption>
       </figure>
+    </div>
+  </section>
+
+  <!-- ============ NEWS · 2026.12.14 ============ -->
+  <section class="section news" id="news">
+    <div class="shell">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">공연 소식 — Concert News</p>
+          <h2>정조와 <em>공자</em>의 만남</h2>
+          <p class="lead">
+            공자의 고향인 중국 곡부(曲阜)의 공자박물관이 한국을 찾아,
+            수원대학교 음악테크놀로지대학과 함께 전통음악 교류의 무대를 엽니다.
+            효(孝)와 예(禮)라는 두 가치로 두 나라의 전통을 잇는 자리입니다.
+          </p>
+        </div>
+        <span class="tag tag--now">2026. 12. 14 (월) 15:30</span>
+      </div>
+
+      <div class="news-top">
+        <figure class="news-poster reveal">
+          <div class="frame">
+            <img src="assets/img/concert-20261214-poster.jpg" width="1200" height="1800" alt="공연 〈정조와 공자의 만남〉 포스터 — 2026년 12월 14일(월) 15:30, 수원대학교 음악테크놀로지대학 콘서트홀, 정조와 공자 이미지와 융건릉 배경" loading="lazy">
+          </div>
+          <figcaption><span>Concert Poster</span><span>2026</span></figcaption>
+        </figure>
+
+        <div class="news-copy reveal">
+          <p class="news-tagline">한·중 전통음악 교류 무대 · 2027년 4월 본공연 사전 쇼케이스</p>
+
+          <dl class="news-facts">
+            <div>
+              <dt>일시</dt>
+              <dd>2026. 12. 14 (월) 15:30</dd>
+            </div>
+            <div>
+              <dt>장소</dt>
+              <dd>수원대학교 음악테크놀로지대학 콘서트홀<br><span class="muted">경기도 화성시 효행구 봉담읍 와우안길 17</span></dd>
+            </div>
+            <div>
+              <dt>출연</dt>
+              <dd>수원대학교 국악과 「국악 헤리티지 연주단」 · 중국 공자박물관 소소악단(簫韶樂團)</dd>
+            </div>
+            <div>
+              <dt>관람</dt>
+              <dd>지역주민 초청 · 선착순 자유 입장</dd>
+            </div>
+          </dl>
+
+          <div class="news-block">
+            <div class="news-part">
+              <span class="k">제1부</span>
+              <h3>정조의 효</h3>
+              <p>
+                수원대학교 국악과 「국악 헤리티지 연주단」이 맡습니다. 봉수당 잔치를 떠올리게 하는
+                정악 〈중광지곡 중 타령〉으로 문을 열고, 〈최옥삼류 가야금 산조〉,
+                판소리 〈심청가〉 중 ‘젖동냥하는 대목’, 민요 〈회심곡〉으로 이어집니다.
+              </p>
+            </div>
+            <div class="news-part">
+              <span class="k">제2부</span>
+              <h3>공자의 예</h3>
+              <p>
+                소소악단의 무대입니다. 손님을 맞는 예를 노래한 〈시경·소아·녹명(鹿鳴)〉으로 시작해
+                〈장대추사〉, 〈복산자·영매〉, 성년의 예를 춤으로 푼 〈급례〉 독무,
+                명대 일무 〈영화지곡〉, 쒀나(嗩吶)가 이끄는 〈백조조봉(百鳥朝鳳)〉으로 마무리합니다.
+              </p>
+            </div>
+          </div>
+
+          <p class="news-note">
+            공자의 고향 곡부의 삼공(공묘·공부·공림)은 1994년 유네스코 세계문화유산에, 정조가 아버지
+            사도세자(장조)와 어머니 혜경궁 홍씨를 모신 화성 융건릉(隆健陵)은 2009년 조선왕릉의 일부로
+            등재됐습니다. 정조는 1795년 화성 봉수당에서 어머니의 회갑 잔치를 열고 그 절차와 음악을
+            《원행을묘정리의궤》에 남겼습니다. <strong>봉수당 잔치는 이번 공연의 소재이며, 당시 연주를
+            그대로 재현하는 무대는 아닙니다.</strong>
+          </p>
+          <p class="news-note">
+            콘서트홀 로비에서는 배너 25장으로 꾸린 두 전시 「공자 코드(孔子密碼)」·「소소아악」이 함께
+            열립니다. 개막식은 15시 30분에 시작해 약 10분간 한·중 두 언어로 전시 해설이 진행되고,
+            이어 본 공연이 열립니다.
+          </p>
+
+          <div class="news-foot">
+            <span>주관 <b>수원대학교 음악테크놀로지대학</b></span>
+            <span>기획·총감독 <b>김영은</b></span>
+            <span class="tel">문의 031-220-2627</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1554,7 +1712,7 @@ em{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:0
   }
 
   /* active nav link */
-  var sections = ['videos','recital','archive-perf','teaching','archive','bio','contact'].map(function(id){ return document.getElementById(id); });
+  var sections = ['news','videos','recital','archive-perf','teaching','archive','bio','contact'].map(function(id){ return document.getElementById(id); });
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
   if ('IntersectionObserver' in window){
     var spy = new IntersectionObserver(function(entries){
