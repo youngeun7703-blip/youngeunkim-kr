@@ -70,6 +70,7 @@ youngeunkim-kr/
 | `concert-20261214-poster.jpg` | 12/14 〈정조와 공자의 만남〉 포스터 | 폭 1200 (2:3) |
 | `program.jpg` / `notes.jpg` / `artists.jpg` | 프로그램지·해설·연주자 소개 | 폭 900 |
 | `winter-2025.jpg` / `spring-2025.jpg` | 지난 공연 포스터 | 폭 900 |
+| `posters/*.jpg` | 2006~2023 지난 공연 포스터 28건 (파일명 `날짜-공연명.jpg`) | 폭 1000 |
 | `rehearsal.jpg` | 교육 활동 사진 | 폭 1400 |
 | `yt-*.jpg` | 영상 썸네일 | 720×1280 |
 
