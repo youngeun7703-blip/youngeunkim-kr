@@ -65,7 +65,8 @@ youngeunkim-kr/
 | 파일 | 용도 | 권장 크기 |
 |---|---|---|
 | `portrait.jpg` | 히어로 세로 사진 | 960×1280 (3:4) |
-| `portrait-square.jpg` | 약력 소개 사진 | 600×600 |
+| `portrait-cello-square.jpg` | 약력 소개 사진(첼로를 안은 스튜디오 컷, apple-touch-icon 겸용) | 800×800 |
+| `portrait-square.jpg` | 옛 네이비 재킷 증명사진 (미사용 보관) | 600×600 |
 | `poster.jpg` | 2026 독주회 포스터 | 폭 1000 |
 | `concert-20261214-poster.jpg` | 12/14 〈정조와 공자의 만남〉 포스터 | 폭 1200 (2:3) |
 | `program.jpg` / `notes.jpg` / `artists.jpg` | 프로그램지·해설·연주자 소개 | 폭 900 |
