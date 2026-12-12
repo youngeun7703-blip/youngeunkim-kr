@@ -5,7 +5,7 @@
 <title>미리보기 (임시)</title>
 <style>
   body{margin:0;background:#5c5647;font:12px/1.4 sans-serif;color:#fff}
-  .row{display:flex;gap:18px;padding:16px}
+  .row{display:flex;gap:16px;padding:14px}
   figure{margin:0}
   figcaption{margin:0 0 6px;letter-spacing:.08em;opacity:.8}
   iframe{width:390px;height:844px;border:0;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.35)}
@@ -13,9 +13,10 @@
 </head>
 <body>
 <div class="row">
-  <figure><figcaption>390 × 844 — 상단</figcaption><iframe id="f1" src="./"></iframe></figure>
-  <figure><figcaption>390 × 844 — 중간</figcaption><iframe id="f2" src="./"></iframe></figure>
-  <figure><figcaption>390 × 844 — 하단</figcaption><iframe id="f3" src="./"></iframe></figure>
+  <figure><figcaption>390 — 상단</figcaption><iframe id="f1" src="./"></iframe></figure>
+  <figure><figcaption>390 — 초대글·일시·장소</figcaption><iframe id="f2" src="./"></iframe></figure>
+  <figure><figcaption>390 — 프로그램</figcaption><iframe id="f3" src="./"></iframe></figure>
+  <figure><figcaption>390 — 하단</figcaption><iframe id="f4" src="./"></iframe></figure>
 </div>
 <script>
   function place(id, y){
@@ -26,9 +27,7 @@
       else w.scrollTo(0, y);
     });
   }
-  place('f1', 0);
-  place('f2', 900);
-  place('f3', 'end');
+  place('f1', 0); place('f2', 620); place('f3', 1180); place('f4', 'end');
 </script>
 </body>
 </html>
