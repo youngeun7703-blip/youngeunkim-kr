@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>미리보기 (임시)</title>
+<style>
+  body{margin:0;background:#5c5647;font:12px/1.4 sans-serif;color:#fff}
+  .row{display:flex;gap:18px;padding:16px}
+  figure{margin:0}
+  figcaption{margin:0 0 6px;letter-spacing:.08em;opacity:.8}
+  iframe{width:390px;height:844px;border:0;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+</style>
+</head>
+<body>
+<div class="row">
+  <figure><figcaption>390 × 844 — 상단</figcaption><iframe id="f1" src="./"></iframe></figure>
+  <figure><figcaption>390 × 844 — 중간</figcaption><iframe id="f2" src="./"></iframe></figure>
+  <figure><figcaption>390 × 844 — 하단</figcaption><iframe id="f3" src="./"></iframe></figure>
+</div>
+<script>
+  function place(id, y){
+    var f = document.getElementById(id);
+    f.addEventListener('load', function(){
+      var w = f.contentWindow;
+      if (y === 'end') w.scrollTo(0, w.document.documentElement.scrollHeight);
+      else w.scrollTo(0, y);
+    });
+  }
+  place('f1', 0);
+  place('f2', 900);
+  place('f3', 'end');
+</script>
+</body>
+</html>
