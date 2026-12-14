@@ -15,14 +15,14 @@
 <meta property="og:title" content="2026.12.14 「정조와 공자의 만남」 모바일 초대장">
 <meta property="og:description" content="12월 14일(월) 오후 3시 30분 · 수원대학교 음악테크놀로지대학 콘서트홀">
 <meta property="og:url" content="https://youngeunkim.kr/1214/">
-<meta property="og:image" content="https://youngeunkim.kr/assets/img/concert-20261214-poster.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="1800">
+<meta property="og:image" content="https://youngeunkim.kr/1214/cover.jpg">
+<meta property="og:image:width" content="827">
+<meta property="og:image:height" content="1170">
 <meta property="og:image:alt" content="〈정조와 공자의 만남〉 포스터 — 정조와 공자의 인물 그림과 화성 융건릉 배경">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2026.12.14 「정조와 공자의 만남」 모바일 초대장">
 <meta name="twitter:description" content="12월 14일(월) 오후 3시 30분 · 수원대학교 음악테크놀로지대학 콘서트홀">
-<meta name="twitter:image" content="https://youngeunkim.kr/assets/img/concert-20261214-poster.jpg">
+<meta name="twitter:image" content="https://youngeunkim.kr/1214/cover.jpg">
 <meta name="theme-color" content="#f7f1e4">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/portrait-cello-square.jpg">
@@ -37,10 +37,9 @@
   "name": "정조와 공자의 만남 — 한·중 전통음악 교류공연",
   "alternateName": "簫韶雅樂 海外巡演 · 韓國站",
   "startDate": "2026-12-14T15:30:00+09:00",
-  "endDate": "2026-12-14T16:50:00+09:00",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "image": "https://youngeunkim.kr/assets/img/concert-20261214-poster.jpg",
+  "image": "https://youngeunkim.kr/1214/cover.jpg",
   "url": "https://youngeunkim.kr/1214/",
   "description": "정조의 효(孝)와 공자의 예(禮)를 한 무대에서 만나는 한·중 전통음악 교류공연. 2027년 4월 본공연에 앞서 선보이는 사전 쇼케이스.",
   "location": {
@@ -49,7 +48,7 @@
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "와우안길 17",
-      "addressLocality": "봉담읍, 화성시",
+      "addressLocality": "봉담읍, 화성시 효행구",
       "addressRegion": "경기도",
       "addressCountry": "KR"
     }
@@ -225,13 +224,34 @@ footer .home a{color:var(--muted); text-decoration:none}
   .wrap{padding-top:44px}
   .poster .frame{box-shadow:0 18px 40px -18px rgba(30,24,16,.5), 0 0 0 1px var(--gold-line), 0 0 0 6px rgba(255,253,247,.8)}
 }
+
+/* 곡별 출연진, 로비 전시와 모바일 QR */
+.greeting p {text-wrap:balance}
+.prog .pieces li+li{margin-top:10px}
+.prog .pieces .piece{font-weight:500}
+.prog .cast{display:block;font-size:13px;line-height:1.72;color:#6b5a46;text-wrap:balance}
+.prog .cast span{display:inline-block}
+.tour,.timing{margin:3px 0 0;font-size:12px;letter-spacing:.02em;color:var(--muted)}
+.timing{margin-top:10px}
+#exhibition p{font-size:14.5px;line-height:1.9;margin:0;color:#3a322a}
+.share{margin-top:34px;text-align:center}
+.qr{margin:22px auto 0;display:block;width:fit-content;line-height:0}
+.qr img{border-radius:10px;box-shadow:0 0 0 1px var(--gold-line),0 6px 16px -10px rgba(38,32,26,.3)}
+.share .hint{margin-top:13px}
+@media(max-width:368px){
+  .greeting{font-size:14.5px}
+  .greeting br{display:none}
+  .facts .v{font-size:16px}
+  .duo .btn{padding:0 5px}
+  .sec-title span{font-size:10px;letter-spacing:.14em}
+}
 </style>
 </head>
 <body>
 <main class="wrap">
 
   <header class="head">
-    <p class="kicker">화성시 문화유산과 함께하는</p>
+    <p class="kicker">한·중 전통음악 교류</p>
     <h1><span class="line">정조와</span><span class="line">공자의 만남</span></h1>
     <p class="subtitle">정조의 효(孝), 공자의 예(禮)</p>
     <p class="org">수원대학교 · 孔子博物館</p>
@@ -240,15 +260,15 @@ footer .home a{color:var(--muted); text-decoration:none}
 
   <figure class="poster">
     <div class="frame">
-      <img src="../assets/img/concert-20261214-poster.jpg" width="1200" height="1800" alt="〈정조와 공자의 만남〉 포스터 — 2026년 12월 14일(월) 15:30, 수원대학교 음악테크놀로지대학 콘서트홀" fetchpriority="high">
+      <img src="cover.jpg" width="827" height="1170" alt="〈정조와 공자의 만남〉 포스터 — 2026년 12월 14일(월) 15:30, 수원대학교 음악테크놀로지대학 콘서트홀" fetchpriority="high">
     </div>
   </figure>
 
   <section class="greeting">
-    <p class="hi">초대합니다</p>
-    <p>정조의 효(孝)와 공자의 예(禮)가<br>한 무대에서 만납니다.</p>
-    <p>수원·화성 지역주민과 함께하는 한·중 문화 교류 음악회로,<br>2027년 4월 본공연에 앞서 먼저 선보이는 사전 쇼케이스입니다.</p>
-    <p>중국 곡부 공자박물관의 소소악단과<br>수원대학교 국악과 국악 헤리티지 연주단이 함께합니다.</p>
+    <p class="hi">효와 예, 음악으로 만나다</p>
+    <p>정조의 효가 깃든 화성에서 <br>한국의 전통음악과 중국 곡부의 예악이 만납니다.</p>
+    <p>서로 다른 문화 속에 이어져 온 <br>존중과 배려의 마음을 음악으로 나누는 자리에 <br>여러분을 초대합니다.</p>
+    <p><em>2027년 4월 본공연 사전 쇼케이스</em></p>
   </section>
 
   <section class="facts">
@@ -257,72 +277,82 @@ footer .home a{color:var(--muted); text-decoration:none}
         <dt>일시</dt>
         <dd>
           <span class="v">2026년 12월 14일 (월)</span>
-          <span class="s">오후 3시 30분 – 4시 50분 · 15:30 – 16:50</span>
+          <span class="s">오후 3시 30분 · 15:30</span>
         </dd>
       </div>
       <div class="row">
         <dt>장소</dt>
         <dd>
-          <span class="v">수원대학교 음악테크놀로지대학 콘서트홀</span>
-          <span class="s">경기도 화성시 봉담읍 와우안길 17</span>
+          <span class="v">수원대학교 음악테크놀로지대학<br>콘서트홀</span>
+          <span class="s">경기도 화성시 효행구 봉담읍 와우안길 17</span>
         </dd>
       </div>
       <div class="row">
         <dt>관람</dt>
         <dd>
-          <span class="v">지역주민과 함께하는 무료 초청</span>
-          <span class="s">별도 예매 없이 자유롭게 입장하실 수 있습니다</span>
+          <span class="v">지역주민과 함께하는 무료 초청 공연</span>
         </dd>
       </div>
     </dl>
   </section>
 
-  <section class="program">
+  <section class="program" id="program">
     <div class="sec-title">
-      <h2>프로그램</h2>
+      <h2>공연 순서</h2>
       <span>Program</span>
     </div>
 
     <ul class="prog">
       <li class="simple">
-        <span class="when"><b>개회</b></span>
-        <span class="t">15:30 – 15:35</span>
+        <span class="when"><b>개막식</b></span>
+        <span class="t">15:30 · 「공자 코드」 전시 안내</span>
       </li>
 
       <li class="part">
-        <div class="when"><b>제1부</b><span>15:35 – 16:10</span></div>
-        <h3>정조의 효<small>국악 헤리티지 연주단</small></h3>
+        <div class="when"><b>제1부</b></div>
+        <h3>정조의 효(孝)<small>수원대학교 국악과 국악 헤리티지 연주단</small></h3>
+        
         <ul class="pieces">
-          <li>중광지곡 중 〈타령〉</li>
-          <li>최옥삼류 가야금 산조</li>
-          <li>심청가 중 〈젖동냥 하는 대목〉</li>
-          <li>회심곡</li>
+          <li><span class="piece">중광지곡(重光之曲) 中 타령(打令)</span><small class="cast"><span>가야금 이예빈</span> · <span>거문고 김예주</span> · <span>대금 장유빈</span> · <span>피리 이준희</span> · <span>해금 오윤서</span> · <span>장구 최문실</span></small></li>
+          <li><span class="piece">최옥삼류 가야금 산조(散調)</span><small class="cast"><span>가야금 오은서</span> · <span>장구 최문실</span></small></li>
+          <li><span class="piece">심청가 中 젖동냥하는 대목</span><small class="cast"><span>판소리 노하윤</span> · <span>고수 최문실</span></small></li>
+          <li><span class="piece">회심곡(回心曲)</span><small class="cast"><span>민요 채서희</span></small></li>
         </ul>
       </li>
 
       <li class="part">
-        <div class="when"><b>제2부</b><span>16:10 – 16:40</span></div>
-        <h3>공자의 예<small>공자박물관 소소악단</small></h3>
-        <p class="s" style="margin:2px 0 0; font-size:12px; letter-spacing:.04em; color:var(--muted)">簫韶雅樂 海外巡演 · 韓國站</p>
+        <div class="when"><b>제2부</b></div>
+        <h3>공자의 예(禮)<small>중국 곡부 공자박물관 소소악단</small></h3>
+        <p class="tour" lang="zh-Hant">簫韶雅樂海外巡演-韓國站</p>
         <ul class="pieces">
-          <li>《시경·소아·녹명》</li>
-          <li>《장대추사》</li>
-          <li>《복산자·영매》</li>
-          <li>《급례(笈禮)》 독무 · 명대 일무 《영화지곡(寧和之曲)》</li>
-          <li>《백조조봉》 쒀나</li>
+          <li><span class="piece">명대 일무(佾舞) 영화지곡(寧和之曲)</span><small class="cast"><span>무용 종샤오, 후샤오디</span></small></li>
+          <li><span class="piece">장대추사(妝臺秋思)</span><small class="cast"><span>슬 류수퉁</span> · <span>퉁소 장샤오원</span></small></li>
+          <li><span class="piece">백조조봉(百鳥朝鳳)</span><small class="cast"><span>태평소 리빈</span> · <span>생황 리원</span> · <span>타악기 종샤오</span></small></li>
+          <li><span class="piece">계례(笄禮) 독무</span><small class="cast"><span>무용 량원신</span></small></li>
+          <li><span class="piece">복산자·영매(卜算子·詠梅)</span><small class="cast"><span>노래 종샤오</span> · <span>완 후샤오디</span> · <span>퉁소 장샤오원</span></small></li>
+          <li><span class="piece">시경·소아·녹명(鹿鳴)</span><small class="cast"><span>노래 종샤오</span> · <span>생황 리빈</span> · <span>슬 류수퉁</span> · <span>지 장샤오원</span> · <span>퉁소 리원</span> · <span>북 후샤오디</span> · <span>무용 량원신, 류쥔빙</span></small></li>
         </ul>
       </li>
 
       <li class="simple">
         <span class="when"><b>폐회</b></span>
-        <span class="t">16:40 – 16:50</span>
+        <span class="t">공식 기념촬영</span>
       </li>
     </ul>
+    <p class="timing">세부 시간은 공연 진행에 따라 달라질 수 있습니다.</p>
   </section>
 
-  <nav class="actions" aria-label="공연 안내 링크">
+  <section id="exhibition">
+    <div class="sec-title">
+      <h2>공자 코드(孔子密码)</h2>
+      <span>Exhibition</span>
+    </div>
+    <p>공자의 생애와 인(仁)·예(禮)·중용(中庸)의 사상을 담은 배너 전시를 콘서트홀 로비에서 만나보세요.</p>
+  </section>
+
+  <nav id="location" class="actions" aria-label="공연 안내 링크">
     <div class="row">
-      <a class="btn btn--primary" href="https://drive.google.com/file/d/1cn3fIOnM3Z2rHRQmfbUvmbXXc5k9-mOt/view?usp=drivesdk" target="_blank" rel="noopener">
+      <a class="btn btn--primary" href="program.pdf" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg>
         전자 프로그램북 보기 <span class="tag">PDF</span>
       </a>
@@ -350,6 +380,13 @@ footer .home a{color:var(--muted); text-decoration:none}
       </a>
     </div>
     <p class="hint">전자 프로그램북에서 곡 해설과 출연진을 보실 수 있습니다</p>
+    <div class="share">
+      <div class="sec-title"><h2>모바일 초대장 QR</h2><span>Invitation</span></div>
+      <a class="qr" href="https://youngeunkim.kr/1214/" aria-label="모바일 초대장 열기">
+        <img width="185" height="185" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA3gAAAN4CAIAAAAeDN0ZAAARCUlEQVR42u3YwZHkKBBAUbQhH7jjBvbjBnesYDyo2eih1JB6z4AKkQLVD645ZwIAgNX+MwIAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAFa6jeCzXKohvNDozRAeOBer5uycvnPOu51T+9D5IrnRBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAgNA0AgAAhCYAAEITAAChCQAAQhMAgDPcRvCM0ZshPCCXGvJ5Vu2f3Z6Hs9571HXttp+dr3f+XyQ3mgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIA8JzbCM6SSw25rtGbl3vQe4+6D6Pu51XPs+q92z/Oqf+L5EYTAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAAB+020E8D2jtyW/k0vd6nlWWbWuqO8r6n6Oun+A5EYTAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAAQtMIAAAQmgAACE0AAIQmAAAITQAAznAbAexv9Lbkd3Kp1vXC+exm1ZyjzgeSG00AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBAPiu2wjOMnozhBfKpYbcP6vWFfWcRp2Pc+H/guRGEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAftNtBM/IpRqC9/5jo7eQz7PKbvPZTdT9E/V9+b8gudEEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAIDvuo3gs9GbIfDr+yeXapiE2T+rnme377P/C0huNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCACA0jQAAAKEJAIDQBABAaAIAgNAEAOAMtxE8I5cacl2jt5DzWbWuqO+LZ/az92XO3pfvYXKjCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAAChCQAA611zTlP4IJe61fOM3qwL58L5wvfwsXV5Hv9fyY0mAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAADRXHNOU3hALjXkukZv5mzObP6+dnvv5oNzmtxoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQDAb7rmnKbwQS51ye+M3kKuaxXzeed8Vq3LObUusA+TG00AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AAPi/rjmnKXyQS93qeUZvIeezal27va/d7LZ/nNN3ntOo+2e371jUfei7mtxoAgCA0AQAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgDAv7rmnKbAr8ulLvmd0ZvneYB1nbV/nPez1uWcOqfJjSYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAHzXNec0hQ9yqUt+Z/S21fPsxnzeOZ9V6/LdeOe5cE7Nx3csudEEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAICfuOacpvBBLnXJ74zeQq5rN6vmvNt87B+cU/8XvmP+35MbTQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAWOOac5rCQXKpS35n9OZ5DnqeVVaty7k4a11RRd3PUfdP1PNlHyY3mgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAAnOc2Av7F6M3z8GO5VENwLsLsw1Vz3u15os7ZuUhuNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAeK/bCD7LpS75ndGbYR70vjDnSPPxHXtmXVHPhf1DcqMJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAEA015zTFA6SS13yO6M36zLnX7fb+9ptXVHfO2fxXSW50QQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAIJprzmkKD8ilhlzX6M2cD5rzqvlEfR7fDXiPqN+N5EYTAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAAD+7ppzmgJ8SS51ye+M3qzrgedZZbd1RZ3zbu8r6vcn6rmwf5IbTQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAA3us2gs9yqYbwQqO3rX5n1T60Lt+xSO/dnM/6Hu723n03khtNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAADe6zaCZ4zeDOEBuVTPc9DzcNZ3Y9X+WbWu3faz77z5kNxoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAQGgaAQAAQhMAAKEJAIDQBAAAoQkAwBluIzhLLjXkukZv1vXAe48656jny/vyXTUf39XkRhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAAQhMAANa7jQC+J5dqCA/MZ/S21bpWPU/U/RP1vfv+nHUu7J/kRhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAgPe6jQBgrVzqVs8zettqXVGfZ7f9s9uc7Z/kRhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAHZxG8FZRm+G4L3/WC7Vfva+rOtLz7NqPvbPWe+L5EYTAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAIDz3EbwjFyqIbzQ6C3k8+y2nz3PWeuKug+jzhmSG00AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAKK55pymAABAcqMJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAAIDQBABCaAAAITQAAEJoAAAhNAACEJgAACE0AAIQmAABCEwAAhCYAAEITAAChCQAAQhMAAKEJAIDQBAAAoQkAgNAEAEBoAgCA0AQAQGgCACA0AQBAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAQhMAAKEJAABCEwAAoQkAgNAEAAChCQCA0AQAQGgCAIDQBABAaAIAIDQBAEBoAgAgNAEAEJoAACA0AQAQmgAACE0AABCaAAAITQAAhCYAAAhNAACEJgAAQhMAAIQmAABCEwAAoQkAAEITAAChCQCA0AQAAKEJAIDQBABAaAIAgNAEAEBoAgAgNAEAQGgCACA0AQAQmgAACE0jAABAaAIAIDQBABCaAAAgNAEAEJoAAAhNAAAQmgAACE0AAIQmAAAITQAAhCYAAEITAACEJgAAW/sDOn1G/4mF8RQAAAAASUVORK5CYII=" alt="정조와 공자의 만남 모바일 초대장 QR 코드">
+      </a>
+      <p class="hint">QR을 스캔하면 초대장과 공연 순서를 볼 수 있습니다.</p>
+    </div>
     <div style="text-align:center">
       <button class="copy" type="button" id="copyLink">
         <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5A1.5 1.5 0 0 0 13.5 4H5.5A1.5 1.5 0 0 0 4 5.5v8A1.5 1.5 0 0 0 5.5 15"/></svg>
@@ -360,6 +397,7 @@ footer .home a{color:var(--muted); text-decoration:none}
 
   <footer>
     <p class="host">주관 <b>수원대학교 음악테크놀로지대학</b></p>
+    <p class="plan">교류 &nbsp; 곡부사범대학 · 공자박물관</p>
     <p class="plan">2027년 4월 본공연 사전 쇼케이스</p>
     <p class="tel">문의 <a href="tel:031-220-2627">031-220-2627</a></p>
     <p class="home"><a href="https://youngeunkim.kr/">YOUNGEUNKIM.KR</a></p>
@@ -379,7 +417,7 @@ footer .home a{color:var(--muted); text-decoration:none}
     function fallback(){
       var i = document.createElement('input');
       i.value = url; document.body.appendChild(i); i.select();
-      try { document.execCommand('copy'); done(); } catch(e){ t.textContent = url; }
+      try { if (document.execCommand('copy')) done(); else t.textContent = url; } catch(e){ t.textContent = url; }
       document.body.removeChild(i);
     }
   });
