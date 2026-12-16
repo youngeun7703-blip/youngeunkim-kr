@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>김영은 첼로 클래스 · 연습 &amp; 레슨</title>
+<meta name="description" content="매일의 연습 타이머·스탬프·루틴 체크와 레슨 노트, 그리고 수원대 음악영재아카데미·학부·일반대학원 입학 안내를 한곳에 담은 김영은 첼로 클래스.">
+<meta name="author" content="김영은">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://youngeunkim.kr/cello-class/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="김영은 | Youngeun Kim">
+<meta property="og:title" content="김영은 첼로 클래스 · 연습 &amp; 레슨">
+<meta property="og:description" content="매일의 작은 연습이 무대가 됩니다 — 연습 타이머·루틴 체크·레슨 노트와 수원대 음악 과정 안내.">
+<meta property="og:url" content="https://youngeunkim.kr/cello-class/">
+<meta property="og:image" content="https://youngeunkim.kr/assets/img/hero-cello.jpg">
+<meta property="og:image:alt" content="첼로를 안고 있는 첼리스트 김영은">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="김영은 첼로 클래스 · 연습 &amp; 레슨">
+<meta name="twitter:description" content="매일의 작은 연습이 무대가 됩니다 — 연습 타이머·루틴 체크·레슨 노트와 수원대 음악 과정 안내.">
+<meta name="twitter:image" content="https://youngeunkim.kr/assets/img/hero-cello.jpg">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/portrait-cello-square.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --surface: #FFFFFF;
+    --surface-soft: #F3EDE3;
+    --ink: #241B15;
+    --ink-muted: #6E6055;
+    --accent: #8C2D38;
+    --accent-soft: #F6E6E8;
+    --gold: #B88B4A;
+    --gold-soft: #F7EFE2;
+    --line: #E6DDD0;
+    --ok: #2E6F4E;
+    --ok-soft: #E5F2EB;
+    --shadow: 0 8px 24px rgba(36, 27, 21, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17120F;
+      --surface: #221B17;
+      --surface-soft: #2C231E;
+      --ink: #F5EFE8;
+      --ink-muted: #B0A396;
+      --accent: #D46A76;
+      --accent-soft: #3D2226;
+      --gold: #D9AC6C;
+      --gold-soft: #362B1C;
+      --line: #392E27;
+      --ok: #68B88E;
+      --ok-soft: #1D3428;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 18px 16px calc(36px + env(safe-area-inset-bottom));
+  }
+  /* Header */
+  .hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--accent) 0%, #5B1A22 100%);
+    color: #FFF9F2;
+    border-radius: 20px;
+    padding: 20px 20px 18px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .hero svg.fhole {
+    position: absolute;
+    right: -10px;
+    top: -12px;
+    width: 110px;
+    height: 140px;
+    opacity: 0.14;
+    pointer-events: none;
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.16);
+    margin-bottom: 8px;
+  }
+  .hero h1 {
+    font-family: "Hahmlet", serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    letter-spacing: -0.02em;
+  }
+  .hero p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.9;
+  }
+
+  /* Navigation Tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 16px;
+    background: var(--surface-soft);
+    padding: 5px;
+    border-radius: 14px;
+  }
+  .tab-btn {
+    border: 0;
+    background: transparent;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 6px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    white-space: nowrap;
+  }
+  .tab-btn.active {
+    background: var(--surface);
+    color: var(--accent);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  @media (min-width: 760px) {
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 16px;
+      align-items: start;
+    }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+  .card-title {
+    font-family: "Hahmlet", serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .pill {
+    font-family: "Pretendard", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--gold);
+  }
+  .pill.ok { background: var(--ok-soft); color: var(--ok); }
+
+  /* Timer */
+  .timer-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--surface-soft);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+  .timer-digits {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .timer-sub { font-size: 12px; color: var(--ink-muted); }
+  .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    border: 0;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 14px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: transform 0.1s ease, opacity 0.15s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: var(--accent); color: #FFF; }
+  .btn-ghost { background: var(--surface-soft); color: var(--ink); border: 1px solid var(--line); }
+  .btn-gold { background: var(--gold); color: #FFF; }
+  .btn-sm { padding: 7px 11px; font-size: 12px; border-radius: 9px; }
+
+  /* Stamp Week */
+  .stamps {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .stamp-day {
+    border: 1px dashed var(--line);
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 8px 2px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 11px;
+    color: var(--ink-muted);
+    transition: all 0.15s ease;
+  }
+  .stamp-day .mark {
+    display: block;
+    font-size: 18px;
+    margin-top: 3px;
+    opacity: 0.22;
+  }
+  .stamp-day.done {
+    border-style: solid;
+    border-color: var(--gold);
+    background: var(--gold-soft);
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .stamp-day.done .mark { opacity: 1; }
+
+  /* Checklist */
+  .check-list { display: flex; flex-direction: column; gap: 8px; }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 12px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: var(--surface);
+    cursor: pointer;
+  }
+  .check-item.checked {
+    background: var(--ok-soft);
+    border-color: transparent;
+  }
+  .check-box {
+    flex: 0 0 22px;
+    height: 22px;
+    border-radius: 7px;
+    border: 2px solid var(--ink-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 1px;
+    color: #FFF;
+  }
+  .check-item.checked .check-box {
+    background: var(--ok);
+    border-color: var(--ok);
+  }
+  .check-text { flex: 1; min-width: 0; }
+  .check-label { font-size: 14px; font-weight: 600; }
+  .check-item.checked .check-label { text-decoration: line-through; opacity: 0.78; }
+  .check-desc { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
+  .del-btn {
+    border: 0; background: transparent; color: var(--ink-muted);
+    font-size: 14px; cursor: pointer; padding: 2px 4px;
+  }
+
+  .add-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  input[type="text"], textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    border-radius: 11px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 14px;
+  }
+  textarea { min-height: 82px; resize: vertical; }
+
+  /* Lesson Tip Card */
+  .tip-quote {
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    background: var(--accent-soft);
+    border-radius: 0 11px 11px 0;
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  /* Promo Finder */
+  .seg-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .seg-btn {
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .seg-btn.active {
+    background: var(--accent);
+    color: #FFF;
+    border-color: var(--accent);
+  }
+  .track-box {
+    background: var(--surface-soft);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .track-box h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-family: "Hahmlet", serif;
+  }
+  .track-box ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+  .track-box li { margin-bottom: 4px; }
+
+  .link-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .save-toast {
+    font-size: 12px;
+    color: var(--ok);
+    margin-top: 6px;
+    min-height: 18px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <svg class="fhole" viewBox="0 0 100 140" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+      <path d="M65 15 C45 15, 42 40, 50 70 C58 100, 52 125, 34 125"/>
+      <circle cx="66" cy="22" r="5" fill="currentColor"/>
+      <circle cx="33" cy="118" r="5" fill="currentColor"/>
+      <path d="M38 68 L62 64"/>
+    </svg>
+    <span class="hero-badge">수원대 음악테크놀로지대학 · 일반대학원 · 영재아카데미</span>
+    <h1>김영은 첼로 클래스</h1>
+    <p>매일의 작은 연습이 무대가 됩니다 · 연습 체크 &amp; 입시·아카데미 안내</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="practice">⏱️ 오늘의 연습</button>
+    <button class="tab-btn" data-tab="lesson">📝 레슨 노트</button>
+    <button class="tab-btn" data-tab="promo">🎓 입학·홍보 안내</button>
+  </nav>
+
+  <!-- TAB 1: PRACTICE -->
+  <section id="tab-practice" class="panel active">
+    <div class="grid-2">
+      <div>
+        <div class="card">
+          <div class="card-title">
+            <span>오늘 연습 타이머</span>
+            <span id="streakPill" class="pill">이번 주 0일 완료</span>
+          </div>
+          <div class="timer-box">
+            <div>
+              <div id="timerDisplay" class="timer-digits">00:00:00</div>
+              <div class="timer-sub">목표 40분 이상 꾸준히 켜 두세요</div>
+            </div>
+            <div class="btn-row">
+              <button id="timerToggle" class="btn btn-primary btn-sm">시작</button>
+              <button id="timerReset" class="btn btn-ghost btn-sm">초기화</button>
+            </div>
+          </div>
+
+          <div style="font-size:12px; font-weight:600; color:var(--ink-muted);">이번 주 연습 스탬프 (요일을 눌러 기록)</div>
+          <div id="stampGrid" class="stamps"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>오늘의 연습 메모</span>
+            <span class="pill ok">자동 저장</span>
+          </div>
+          <textarea id="practiceMemo" placeholder="잘 안 된 마디, 보잉 질문, 음정 포인트 등을 적어 두세요."></textarea>
+          <div id="memoSaved" class="save-toast"></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <div class="card-title">
+            <span>연습 루틴 체크</span>
+            <span id="routineProgress" class="pill">0 / 5</span>
+          </div>
+          <div id="routineList" class="check-list"></div>
+          <div class="add-row">
+            <input id="newRoutineInput" type="text" placeholder="내 곡이나 연습 항목 추가 (예: 바흐 무반주 1번)">
+            <button id="addRoutineBtn" class="btn btn-primary btn-sm" style="white-space:nowrap;">추가</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: LESSON -->
+  <section id="tab-lesson" class="panel">
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">
+          <span>김영은 교수님 원포인트 팁</span>
+          <span class="pill">이번 주 과제</span>
+        </div>
+        <div class="tip-quote">
+          “어깨와 오른손 힘을 빼고, 활이 현에 닿는 무게(Arm Weight)를 먼저 느껴 보세요. 소리가 열리면 음정도 훨씬 선명해집니다.”
+        </div>
+        <div id="lessonList" class="check-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>학생 · 레슨생 기록 &amp; 질문</span>
+          <span class="pill ok">공유용</span>
+        </div>
+        <input id="studentName" type="text" placeholder="이름 또는 과정 (예: 홍길동 · 입시반)" style="margin-bottom:8px;">
+        <textarea id="lessonQuestion" placeholder="다음 레슨 때 여쭤보고 싶은 곡이나 테크닉을 적어 두세요."></textarea>
+        <div class="btn-row" style="margin-top:10px;">
+          <button id="saveLessonBtn" class="btn btn-primary btn-sm">기록 저장</button>
+          <a class="btn btn-ghost btn-sm" id="lessonMailBtn" href="mailto:youngeun_Kim@hotmail.com?subject=%5B%EA%B9%80%EC%98%81%EC%9D%80%20%EC%B2%BC%EB%A1%9C%20%ED%81%B4%EB%9E%98%EC%8A%A4%20%EB%A0%88%EC%8A%A8%20%EC%A7%88%EB%AC%B8%5D">📧 레슨 질문 보내기</a>
+        </div>
+        <div id="lessonSaved" class="save-toast"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: PROMO & ADMISSIONS -->
+  <section id="tab-promo" class="panel">
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">
+          <span>나에게 맞는 수원대 음악 과정</span>
+          <span class="pill">학생·학부모 안내</span>
+        </div>
+        <div class="seg-row" id="trackSeg">
+          <button class="seg-btn active" data-track="academy">초·중등 영재아카데미</button>
+          <button class="seg-btn" data-track="undergrad">수원대 음대(학부)</button>
+          <button class="seg-btn" data-track="grad">일반대학원(석·박사)</button>
+        </div>
+        <div id="trackDetail" class="track-box"></div>
+        <div class="tip-quote" style="margin-bottom:0;">
+          <strong>왜 수원대 음악테크놀로지대학인가요?</strong><br>
+          전통 클래식 실기(관현악·성악·피아노·국악)와 AI·음악테크놀로지 융합, 화성·중국 곡부사범대 등 국내외 무대 경험을 함께 키웁니다.
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>공연 · 입시 상담 &amp; 공식 채널</span>
+          <span class="pill ok">바로 연결</span>
+        </div>
+        <p style="font-size:13px; color:var(--ink-muted); margin-top:0;">
+          레슨·입시·영재아카데미·일반대학원 상담이나 연주 영상이 궁금하시면 아래 버튼을 눌러 바로 확인하세요.
+        </p>
+        <div class="link-grid">
+          <a class="btn btn-primary" href="https://youngeunkim.kr" target="_blank" rel="noopener">🌐 공식 홈페이지</a>
+          <a class="btn btn-gold" href="https://www.instagram.com/kimyoungeun2799/" target="_blank" rel="noopener">📸 인스타그램</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/channel/UCtFNCvPmdyA56q7VSZXq1DQ" target="_blank" rel="noopener">▶️ 유튜브 연주</a>
+          <a class="btn btn-ghost" href="mailto:youngeun_Kim@hotmail.com?subject=%5B%EC%88%98%EC%9B%90%EB%8C%80%20%EC%9D%8C%EB%8C%80%C2%B7%EC%9D%BC%EB%B0%98%EB%8C%80%ED%95%99%EC%9B%90%C2%B7%EC%98%81%EC%9E%AC%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%20%EC%9E%85%ED%95%99%C2%B7%EB%A0%88%EC%8A%A8%20%EB%AC%B8%EC%9D%98%5D">💬 입학·레슨 문의</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function() {
+  const DAYS = ["월", "화", "수", "목", "금", "토", "일"];
+  const DEFAULT_ROUTINES = [
+    { id: "r1", label: "개방현 롱톤 (C·G·D·A 각 4박)", desc: "프로그에서 팁까지 활 무게 고르게 유지하기" },
+    { id: "r2", label: "음계(스케일) & 아르페지오", desc: "메트로놈 60에 맞춰 왼손 포지션 이동 점검" },
+    { id: "r3", label: "에튀드 (포퍼 / 도차우어 등)", desc: "어려운 패시지는 2마디씩 끊어 느리게 반복" },
+    { id: "r4", label: "전공곡 · 입시곡 통주", desc: "중간에 멈추지 않고 무대처럼 끝까지 연주" },
+    { id: "r5", label: "녹음 후 1분 다시 듣기", desc: "음정·박자·호흡이 흔들리는 지점 체크" }
+  ];
+  const DEFAULT_LESSONS = [
+    { id: "l1", label: "활 쓰기 균형: 활 절반 이상 여유 있게 쓰기", desc: "급하게 긋지 말고 현을 끌고 가는 느낌으로" },
+    { id: "l2", label: "왼손 엄지 힘 빼고 아치 모양 유지", desc: "시프팅 직전 손가락 압력을 살짝 풀기" },
+    { id: "l3", label: "프레이즈 끝음 처리까지 호흡 연결", desc: "소리가 뚝 끊기지 않게 여운 남기기" }
+  ];
+  const TRACKS = {
+    academy: {
+      title: "🌱 수원대학교 음악영재아카데미 (초·중등)",
+      items: [
+        "현직 수원대 음대 교수진의 체계적인 1:1 실기 및 앙상블 지도",
+        "정기 실기평가회·벨칸토아트센터 무대 경험 제공",
+        "지역 예술 프로그램(화성 5색 퓨전 오케스트라 등) 연계 성장"
+      ]
+    },
+    undergrad: {
+      title: "🎻 수원대학교 음악테크놀로지대학 (학부 5개 학과)",
+      items: [
+        "관현악과 · 성악과 · 피아노과 · 국악과 · 아트앤테크놀로지작곡과",
+        "콩쿠르 입상자 신입생 장학금 및 성적 연계 장학 제도 운영",
+        "가족오페라 <마술피리>, 한·중 문화교류 무대 등 실전 공연 참여"
+      ]
+    },
+    grad: {
+      title: "🎓 수원대학교 일반대학원 음악학과 (석·박사 과정)",
+      items: [
+        "김영은 주임교수 직속 전공 실기 및 논문·리사이틀 심화 지도",
+        "국내외 교류 연주(곡부사범대 공동협력 등) 및 전문 연주자 커리어 지원",
+        "직장인·현직 연주자도 병행 가능한 실전 중심 연구 환경"
+      ]
+    }
+  };
+
+  function loadJSON(key, fallback) {
+    try {
+      const v = localStorage.getItem(key);
+      return v ? JSON.parse(v) : fallback;
+    } catch (_) { return fallback; }
+  }
+  function saveJSON(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (_) {}
+  }
+
+  // Tabs
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+    });
+  });
+
+  // Timer
+  let totalSec = Number(localStorage.getItem("practice_seconds_v1") || 0);
+  let running = false;
+  let timerId = null;
+  const timerEl = document.getElementById("timerDisplay");
+  const toggleEl = document.getElementById("timerToggle");
+  function fmt(sec) {
+    const h = String(Math.floor(sec / 3600)).padStart(2, "0");
+    const m = String(Math.floor((sec % 3600) / 60)).padStart(2, "0");
+    const s = String(sec % 60).padStart(2, "0");
+    return `${h}:${m}:${s}`;
+  }
+  timerEl.textContent = fmt(totalSec);
+  toggleEl.addEventListener("click", () => {
+    if (running) {
+      clearInterval(timerId);
+      running = false;
+      toggleEl.textContent = "계속";
+      localStorage.setItem("practice_seconds_v1", String(totalSec));
+    } else {
+      running = true;
+      toggleEl.textContent = "일시정지";
+      timerId = setInterval(() => {
+        totalSec += 1;
+        timerEl.textContent = fmt(totalSec);
+        if (totalSec % 5 === 0) localStorage.setItem("practice_seconds_v1", String(totalSec));
+      }, 1000);
+    }
+  });
+  document.getElementById("timerReset").addEventListener("click", () => {
+    clearInterval(timerId);
+    running = false;
+    totalSec = 0;
+    timerEl.textContent = fmt(0);
+    toggleEl.textContent = "시작";
+    localStorage.setItem("practice_seconds_v1", "0");
+  });
+
+  // Stamps
+  let stamps = loadJSON("practice_stamps_v1", [false, false, false, false, false, false, false]);
+  const stampGrid = document.getElementById("stampGrid");
+  const streakPill = document.getElementById("streakPill");
+  function renderStamps() {
+    stampGrid.innerHTML = "";
+    let count = 0;
+    DAYS.forEach((d, idx) => {
+      if (stamps[idx]) count++;
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "stamp-day" + (stamps[idx] ? " done" : "");
+      el.innerHTML = `${d}<span class="mark">${stamps[idx] ? "🎻" : "○"}</span>`;
+      el.addEventListener("click", () => {
+        stamps[idx] = !stamps[idx];
+        saveJSON("practice_stamps_v1", stamps);
+        renderStamps();
+      });
+      stampGrid.appendChild(el);
+    });
+    streakPill.textContent = `이번 주 ${count}일 완료`;
+  }
+  renderStamps();
+
+  // Routines
+  let customRoutines = loadJSON("custom_tasks_v1", []);
+  let checks = loadJSON("practice_checks_v1", {});
+  const routineList = document.getElementById("routineList");
+  const routineProgress = document.getElementById("routineProgress");
+
+  function renderRoutines() {
+    const all = [...DEFAULT_ROUTINES, ...customRoutines];
+    routineList.innerHTML = "";
+    let done = 0;
+    all.forEach(item => {
+      const isChecked = !!checks[item.id];
+      if (isChecked) done++;
+      const row = document.createElement("div");
+      row.className = "check-item" + (isChecked ? " checked" : "");
+      row.innerHTML = `
+        <div class="check-box">${isChecked ? "✓" : ""}</div>
+        <div class="check-text">
+          <div class="check-label">${item.label}</div>
+          ${item.desc ? `<div class="check-desc">${item.desc}</div>` : ""}
+        </div>
+        ${item.custom ? `<button class="del-btn" title="삭제">✕</button>` : ""}
+      `;
+      row.addEventListener("click", (e) => {
+        if (e.target.classList.contains("del-btn")) {
+          customRoutines = customRoutines.filter(c => c.id !== item.id);
+          delete checks[item.id];
+          saveJSON("custom_tasks_v1", customRoutines);
+          saveJSON("practice_checks_v1", checks);
+          renderRoutines();
+          return;
+        }
+        checks[item.id] = !checks[item.id];
+        saveJSON("practice_checks_v1", checks);
+        renderRoutines();
+      });
+      routineList.appendChild(row);
+    });
+    routineProgress.textContent = `${done} / ${all.length}`;
+  }
+  renderRoutines();
+
+  document.getElementById("addRoutineBtn").addEventListener("click", () => {
+    const inp = document.getElementById("newRoutineInput");
+    const val = inp.value.trim();
+    if (!val) return;
+    customRoutines.push({ id: "c_" + Date.now(), label: val, desc: "직접 추가한 연습 항목", custom: true });
+    saveJSON("custom_tasks_v1", customRoutines);
+    inp.value = "";
+    renderRoutines();
+  });
+
+  // Memo
+  const memoEl = document.getElementById("practiceMemo");
+  const memoSavedEl = document.getElementById("memoSaved");
+  const savedMemo = localStorage.getItem("practice_memo_v1");
+  if (savedMemo !== null) memoEl.value = savedMemo;
+  memoEl.addEventListener("input", () => {
+    localStorage.setItem("practice_memo_v1", memoEl.value);
+    memoSavedEl.textContent = "메모가 저장되었어요.";
+  });
+
+  // Lesson Tab
+  let lessonChecks = loadJSON("lesson_checks_v1", {});
+  const lessonList = document.getElementById("lessonList");
+  function renderLessons() {
+    lessonList.innerHTML = "";
+    DEFAULT_LESSONS.forEach(item => {
+      const isChecked = !!lessonChecks[item.id];
+      const row = document.createElement("div");
+      row.className = "check-item" + (isChecked ? " checked" : "");
+      row.innerHTML = `
+        <div class="check-box">${isChecked ? "✓" : ""}</div>
+        <div class="check-text">
+          <div class="check-label">${item.label}</div>
+          <div class="check-desc">${item.desc}</div>
+        </div>
+      `;
+      row.addEventListener("click", () => {
+        lessonChecks[item.id] = !lessonChecks[item.id];
+        saveJSON("lesson_checks_v1", lessonChecks);
+        renderLessons();
+      });
+      lessonList.appendChild(row);
+    });
+  }
+  renderLessons();
+
+  const nameEl = document.getElementById("studentName");
+  const qEl = document.getElementById("lessonQuestion");
+  const lessonSavedEl = document.getElementById("lessonSaved");
+  const savedLessonNote = loadJSON("lesson_notes_v1", null);
+  if (savedLessonNote) {
+    nameEl.value = savedLessonNote.name || "";
+    qEl.value = savedLessonNote.question || "";
+  }
+  document.getElementById("saveLessonBtn").addEventListener("click", () => {
+    saveJSON("lesson_notes_v1", { name: nameEl.value.trim(), question: qEl.value.trim() });
+    lessonSavedEl.textContent = "레슨 기록이 저장되었어요.";
+  });
+
+  // 레슨 질문 메일 링크에 적은 이름·질문을 함께 담기
+  const lessonMailBtn = document.getElementById("lessonMailBtn");
+  function updateLessonMail() {
+    const subject = encodeURIComponent("[김영은 첼로 클래스 레슨 질문]");
+    const body = [(nameEl.value.trim() ? "이름·과정: " + nameEl.value.trim() : ""), qEl.value.trim()].filter(Boolean).join("\n\n");
+    lessonMailBtn.href = "mailto:youngeun_Kim@hotmail.com?subject=" + subject + (body ? "&body=" + encodeURIComponent(body) : "");
+  }
+  nameEl.addEventListener("input", updateLessonMail);
+  qEl.addEventListener("input", updateLessonMail);
+  updateLessonMail();
+
+  // Promo Tab
+  const trackDetail = document.getElementById("trackDetail");
+  function renderTrack(key) {
+    const t = TRACKS[key] || TRACKS.academy;
+    trackDetail.innerHTML = `<h3>${t.title}</h3><ul>${t.items.map(i => `<li>${i}</li>`).join("")}</ul>`;
+  }
+  renderTrack("academy");
+  document.querySelectorAll("#trackSeg .seg-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#trackSeg .seg-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderTrack(btn.dataset.track);
+    });
+  });
+})();
+</script>
+</body>
+</html>

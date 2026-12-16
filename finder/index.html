@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>수원대 음대·대학원 1분 전공 찾기</title>
+<meta name="description" content="초·중등 영재아카데미부터 학부 입시, 일반대학원 석·박사까지 — 3가지만 고르면 나에게 맞는 수원대 음악 과정과 첼로 클래스를 바로 찾아 드립니다.">
+<meta name="author" content="김영은">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://youngeunkim.kr/finder/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="김영은 | Youngeun Kim">
+<meta property="og:title" content="수원대 음대·대학원 1분 전공 찾기 | 김영은">
+<meta property="og:description" content="3가지만 고르면 나에게 맞는 수원대 음대·대학원 과정과 첼로 클래스가 바로 나옵니다.">
+<meta property="og:url" content="https://youngeunkim.kr/finder/">
+<meta property="og:image" content="https://youngeunkim.kr/assets/img/hero-cello.jpg">
+<meta property="og:image:alt" content="첼로를 안고 있는 첼리스트 김영은">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="수원대 음대·대학원 1분 전공 찾기 | 김영은">
+<meta name="twitter:description" content="3가지만 고르면 나에게 맞는 수원대 음대·대학원 과정과 첼로 클래스가 바로 나옵니다.">
+<meta name="twitter:image" content="https://youngeunkim.kr/assets/img/hero-cello.jpg">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/portrait-cello-square.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+  :root {
+    --bg: #F6F4EF;
+    --surface: #FFFFFF;
+    --surface-soft: #ECE8DF;
+    --ink: #1D2228;
+    --ink-muted: #5F6773;
+    --navy: #1E3A5F;
+    --navy-soft: #E8EFF7;
+    --cello: #8C2D38;
+    --cello-soft: #F7E8EA;
+    --gold: #B88B4A;
+    --line: #E0DBD0;
+    --shadow: 0 10px 26px rgba(29, 34, 40, 0.07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121519;
+      --surface: #1B2027;
+      --surface-soft: #252B34;
+      --ink: #F2F4F7;
+      --ink-muted: #9FA8B5;
+      --navy: #6DA3E0;
+      --navy-soft: #1E2E42;
+      --cello: #E07481;
+      --cello-soft: #3B2024;
+      --gold: #D9AC6C;
+      --line: #2F3640;
+      --shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 18px 16px calc(38px + env(safe-area-inset-bottom));
+  }
+  .banner {
+    background: linear-gradient(135deg, #1E3A5F 0%, #8C2D38 100%);
+    color: #FFF;
+    border-radius: 20px;
+    padding: 22px 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+  .banner .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.18);
+    margin-bottom: 8px;
+  }
+  .banner h1 {
+    font-family: "Hahmlet", serif;
+    font-size: 21px;
+    margin: 0 0 6px;
+    letter-spacing: -0.02em;
+  }
+  .banner p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.92;
+  }
+
+  .progress-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .bar-bg {
+    flex: 1;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--surface-soft);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    width: 33%;
+    background: linear-gradient(90deg, var(--navy), var(--cello));
+    transition: width 0.25s ease;
+  }
+  .step-txt {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink-muted);
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .q-title {
+    font-family: "Hahmlet", serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 6px;
+  }
+  .q-sub {
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin: 0 0 14px;
+  }
+  .opt-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  @media (min-width: 640px) {
+    .opt-list.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .opt-btn {
+    text-align: left;
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    border-radius: 14px;
+    padding: 13px 14px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s ease;
+  }
+  .opt-btn:hover { border-color: var(--cello); }
+  .opt-btn strong { display: block; font-size: 14px; margin-bottom: 2px; }
+  .opt-btn span { font-size: 12px; color: var(--ink-muted); }
+  .opt-btn.selected {
+    background: var(--cello-soft);
+    border-color: var(--cello);
+  }
+
+  .result-hero {
+    background: var(--cello-soft);
+    border: 1px solid var(--cello);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .result-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--cello);
+    color: #FFF;
+    margin-bottom: 6px;
+  }
+  .result-hero h2 {
+    font-family: "Hahmlet", serif;
+    font-size: 19px;
+    margin: 0 0 6px;
+  }
+  .result-hero p { margin: 0; font-size: 13px; }
+
+  .point-list {
+    margin: 12px 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .point-list li {
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .btn-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  @media (min-width: 560px) {
+    .btn-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .btn {
+    border: 0;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .btn-primary { background: var(--cello); color: #FFF; }
+  .btn-navy { background: var(--navy); color: #FFF; }
+  .btn-ghost { background: var(--surface-soft); color: var(--ink); border: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="banner">
+    <span class="tag">수원대학교 음악테크놀로지대학 · 일반대학원 · 영재아카데미</span>
+    <h1>나에게 맞는 수원대 음악 과정 찾기</h1>
+    <p>3가지만 선택하면 나에게 딱 맞는 전공 트랙과 첼로·실기 장학 혜택을 바로 보여 드려요.</p>
+  </header>
+
+  <div id="progressWrap" class="progress-wrap">
+    <div class="bar-bg"><div id="barFill" class="bar-fill"></div></div>
+    <div id="stepTxt" class="step-txt">1 / 3</div>
+  </div>
+
+  <div id="stage" class="card"></div>
+</div>
+
+<script>
+(function() {
+  const answers = { level: null, interest: null, goal: null };
+  let step = 1;
+
+  const QUESTIONS = {
+    1: {
+      title: "1. 현재 어떤 단계에 계신가요?",
+      sub: "학생 본인 또는 학부모님께서 해당하는 과정을 골라 주세요.",
+      cols: false,
+      key: "level",
+      options: [
+        { val: "elem", title: "🌱 초등 · 중학생", desc: "기초 실기 탄탄히 & 영재교육·오케스트라 경험" },
+        { val: "high", title: "🎻 고등학생 · 입시 준비생", desc: "수원대 음악테크놀로지대학 학부 진학 희망" },
+        { val: "grad", title: "🎓 대졸 · 현직 연주자 / 교사", desc: "일반대학원 석사·박사 심화 실기 및 연구" }
+      ]
+    },
+    2: {
+      title: "2. 관심 있는 악기나 분야는 무엇인가요?",
+      sub: "복수 전공·융합 수업도 가능하지만 주 전공을 먼저 골라 주세요.",
+      cols: true,
+      key: "interest",
+      options: [
+        { val: "cello", title: "🎻 첼로 (Cello)", desc: "김영은 교수 직속 지도 · 독주 및 앙상블" },
+        { val: "orch", title: "🎺 관현악 (바이올린·비올라·관악 등)", desc: "오케스트라 실전 무대 중심" },
+        { val: "vocal_piano", title: "🎤 성악 · 피아노", desc: "오페라·반주·독주 무대 실기" },
+        { val: "gugak_ai", title: "🎵 국악 · AI 작곡·테크놀로지", desc: "전통과 AI 융합 창작" }
+      ]
+    },
+    3: {
+      title: "3. 수원대에서 가장 기대하는 점은 무엇인가요?",
+      sub: "가장 중요하게 생각하시는 한 가지를 골라 주세요.",
+      cols: false,
+      key: "goal",
+      options: [
+        { val: "stage", title: "🏛️ 많은 무대 경험과 해외 교류", desc: "예술의전당·화성무대·중국 곡부사범대 교류 등" },
+        { val: "mentor", title: "👩‍🏫 교수진의 밀착 실기 레슨", desc: "1:1 맞춤형 지도와 탄탄한 기본기" },
+        { val: "scholarship", title: "🏅 콩쿠르·장학 혜택과 진로", desc: "입상자 장학금 및 음악테크놀로지 융합 진로" }
+      ]
+    }
+  };
+
+  function buildResult() {
+    const isCello = answers.interest === "cello";
+    let badge = "";
+    let title = "";
+    let summary = "";
+    let points = [];
+
+    if (answers.level === "elem") {
+      badge = "초·중등 맞춤 추천";
+      title = isCello ? "🎻 수원대 음악영재아카데미 · 첼로 클래스" : "🌱 수원대 음악영재아카데미";
+      summary = "수원대 음악대학 교수진이 직접 지도하며, 어린 시기부터 올바른 자세와 무대 감각을 키울 수 있는 과정이에요.";
+      points = [
+        isCello
+          ? "<strong>김영은 교수님(첼리스트) 지도 라인</strong>으로 기초 보잉·음정부터 콩쿠르·입시까지 탄탄히 연결됩니다."
+          : "전공별 현직 음대 교수진의 맞춤형 실기 레슨과 앙상블 수업을 함께 받아요.",
+        "벨칸토아트센터 정기 실기평가회와 화성시 지역 예술 프로그램 무대 경험을 쌓을 수 있어요.",
+        "단순 취미를 넘어 예고·음대 진학까지 이어지는 체계적인 로드맵을 제공합니다."
+      ];
+    } else if (answers.level === "grad") {
+      badge = "석·박사 과정 추천";
+      title = isCello ? "🎓 수원대 일반대학원 음악학과 · 첼로 석·박사" : "🎓 수원대 일반대학원 음악학과 (석·박사)";
+      summary = "실기와 연구를 병행하며 전문 연주자·교육자로 한 단계 도약하는 일반대학원 정식 학위 과정입니다.";
+      points = [
+        isCello
+          ? "<strong>김영은 주임교수(비엔나 출생·서울대·Mannes·Rutgers 박사)</strong>의 1:1 심화 첼로 레슨 및 리사이틀 지도!"
+          : "각 전공 주임·전임 교수진의 1:1 심화 실기 및 학술 논문 지도.",
+        "중국 곡부사범대 등 국제 교류 연주회와 지역 문화재단 연계 무대에 함께 참여할 수 있어요.",
+        "학부 강의·앙상블 코칭 등 실전 교육 경력까지 이어지는 네트워크를 제공합니다."
+      ];
+    } else {
+      badge = "학부 입시 맞춤 추천";
+      title = isCello ? "🎻 수원대 음악테크놀로지대학 관현악과 · 첼로" : "🏛️ 수원대학교 음악테크놀로지대학 (학부)";
+      summary = "전통 클래식 실기 역량과 AI·음악테크놀로지 시대의 실전 무대 경험을 모두 갖춘 4년제 음악대학입니다.";
+      points = [
+        isCello
+          ? "<strong>첼로 전공 집중 육성</strong> — 김영은 교수님 직접 지도로 실내악·오케스트라·독주 무대를 모두 경험해요."
+          : "관현악과·성악과·피아노과·국악과·아트앤테크놀로지작곡과 간 활발한 융합 무대!",
+        "오페라 &lt;마술피리&gt;, 한·중 교류 음악회 등 재학 중 실제 대형 공연 무대에 오를 수 있어요.",
+        "전국 음악콩쿠르 입상자 신입생 장학금 및 성적 장학 제도로 학비 부담을 낮춰 드립니다."
+      ];
+    }
+
+    if (answers.goal === "scholarship") {
+      points.push("<strong>장학 안내</strong>: 콩쿠르 입상 혜택과 성적 유지 장학금 등 실기 우수 학생 지원이 열려 있어요.");
+    } else if (answers.goal === "stage") {
+      points.push("<strong>무대 특전</strong>: 교내 벨칸토아트센터뿐 아니라 외부 기획공연·해외 교류 무대 기회가 풍부해요.");
+    }
+
+    return { badge, title, summary, points };
+  }
+
+  function render() {
+    const stage = document.getElementById("stage");
+    const barFill = document.getElementById("barFill");
+    const stepTxt = document.getElementById("stepTxt");
+    const progressWrap = document.getElementById("progressWrap");
+
+    if (step <= 3) {
+      progressWrap.style.display = "flex";
+      barFill.style.width = `${(step / 3) * 100}%`;
+      stepTxt.textContent = `${step} / 3`;
+      const q = QUESTIONS[step];
+      stage.innerHTML = `
+        <h2 class="q-title">${q.title}</h2>
+        <p class="q-sub">${q.sub}</p>
+        <div class="opt-list ${q.cols ? "cols-2" : ""}">
+          ${q.options.map(o => `
+            <button class="opt-btn ${answers[q.key] === o.val ? "selected" : ""}" data-val="${o.val}">
+              <strong>${o.title}</strong>
+              <span>${o.desc}</span>
+            </button>
+          `).join("")}
+        </div>
+        ${step > 1 ? `<div style="margin-top:12px;"><button id="prevBtn" class="btn btn-ghost" style="width:100%;">← 이전 질문</button></div>` : ""}
+      `;
+      stage.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          answers[q.key] = btn.dataset.val;
+          try { localStorage.setItem("finder_last_result_v1", JSON.stringify(answers)); } catch (_) {}
+          step += 1;
+          render();
+        });
+      });
+      const prev = document.getElementById("prevBtn");
+      if (prev) prev.addEventListener("click", () => { step -= 1; render(); });
+    } else {
+      progressWrap.style.display = "none";
+      const r = buildResult();
+      stage.innerHTML = `
+        <div class="result-hero">
+          <span class="result-badge">${r.badge}</span>
+          <h2>${r.title}</h2>
+          <p>${r.summary}</p>
+        </div>
+        <ul class="point-list">
+          ${r.points.map(p => `<li>${p}</li>`).join("")}
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:youngeun_Kim@hotmail.com?subject=%5B%EC%88%98%EC%9B%90%EB%8C%80%20%EC%9D%8C%EB%8C%80%C2%B7%EC%B2%BC%EB%A1%9C%20%EC%83%81%EB%8B%B4%5D">💬 입학 · 첼로 레슨 상담</a>
+          <a class="btn btn-navy" href="https://youngeunkim.kr" target="_blank" rel="noopener">🌐 김영은 교수 홈페이지</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/kimyoungeun2799/" target="_blank" rel="noopener">📸 연주 영상 보러 가기</a>
+          <button id="retryBtn" class="btn btn-ghost">🔄 처음부터 다시 해보기</button>
+        </div>
+      `;
+      document.getElementById("retryBtn").addEventListener("click", () => {
+        step = 1;
+        render();
+      });
+    }
+  }
+  render();
+})();
+</script>
+</body>
+</html>
